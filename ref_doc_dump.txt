@@ -1,0 +1,729 @@
+[5] (style=Heading 2, align=CENTER (1)): BONAFIDE CERTIFICATE
+[6] (style=Normal, align=None): Certified that this Report titled “CivicRoute AI :Multilingual Grievance Redressal & Intelligent Routing Engine” is the bonafide work of
+[7] (style=Body Text, align=None): who carried out the project work under my supervision.
+[13] (style=Normal, align=CENTER (1)):                                                                                                   QUALITY POLICY
+[14] (style=Body Text Report, align=None): To establish a system of Quality Enhancement, which would on a continuous basis evaluate and enhance the quality of teaching – learning, research and extension activities of the institution, leading to improvements in all processes, enabling the institution to attain excellence.
+[15] (style=Normal, align=CENTER (1)): INSTITUTE VISION
+[16] (style=Body Text Report, align=None): To be recognized as a premier institution, grooming students into globally acknowledged engineering professionals.
+[17] (style=Normal, align=CENTER (1)): INSTITUTE MISSION
+[18] (style=Body Text Report, align=None): Providing outcome and value-based engineering education
+[19] (style=Body Text Report, align=None): Nurturing research and entrepreneurial culture
+[20] (style=Body Text Report, align=None): Enabling students to be industry ready and fulfill their career aspirations
+[21] (style=Body Text Report, align=None): Grooming students through behavioral and leadership training programs
+[22] (style=Body Text Report, align=None): Making students socially responsible
+[23] (style=Normal, align=CENTER (1)): DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+[24] (style=Normal, align=CENTER (1)): DEPARTMENT VISION
+[25] (style=Body Text Report, align=None): To build a conducive academic and research environment in the stream of Artificial Intelligence and Data Science for enabling global education, research and entrepreneurship.
+[26] (style=Normal, align=CENTER (1)): DEPARTMENT MISSION
+[27] (style=Body Text Report, align=None): Update and enrich the curriculum by integrating global trends and technological advancements to ensure the academic excellence.
+[28] (style=Body Text Report, align=None): Promote a research-driven environment by providing access to state-of-the-art infrastructure with emerging technologies.
+[29] (style=Body Text Report, align=None): Empower the faculty through continuous upskilling, international collaborations, and active research engagement to provide globally competent education.
+[30] (style=Body Text Report, align=None): Encourage student-centric, industry-aligned learning that nurtures innovation and entrepreneurship activities for solving real-world and societal challenges.
+[31] (style=Normal, align=CENTER (1)): PROGRAM EDUCATIONAL OBJECTIVES
+[32] (style=Body Text Report, align=None): PEO1: Build a progressive professional career in industry, or pursue higher education, or succeed as an entrepreneur.
+[33] (style=Body Text Report, align=None): PEO2: Excell in cutting-edge technologies of Artificial Intelligence and Data Science to address real world challenges.
+[34] (style=Body Text Report, align=None): PEO3: Exhibit professional ethics, involvement in team work in their profession and contributing to the advancement of society.
+[35] (style=Normal, align=CENTER (1)): PROGRAM OUTCOMES
+[36] (style=Body Text Report, align=None): PO1: Engineering Knowledge: Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems.
+[37] (style=Body Text Report, align=None): PO2: Problem Analysis: Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions with consideration for sustainable development. (WK1 to WK4)
+[38] (style=Body Text Report, align=None): PO3: Design/Development of Solutions: Design creative solutions for complex engineering problems and design/develop systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net zero carbon, culture, society and environment as required. (WK5)
+[39] (style=Body Text Report, align=None): PO4: Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8).
+[40] (style=Body Text Report, align=None): PO5: Engineering Tool Usage: Create, select and apply appropriate techniques, resources and modern engineering & IT tools, including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)
+[41] (style=Body Text Report, align=None): PO6: The Engineer and The World: Analyze and evaluate societal and environmental aspects while solving complex engineering problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, and WK7).
+[42] (style=Body Text Report, align=None): PO7: Ethics: Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national & international laws. (WK9)
+[43] (style=Body Text Report, align=None): PO8: Individual and Collaborative Team work: Function effectively as an individual, and as a member or leader in diverse/multi-disciplinary teams.
+[44] (style=Body Text Report, align=None): PO9: Communication: Communicate effectively and inclusively within the engineering community and society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations considering cultural, language, and learning differences
+[45] (style=Body Text Report, align=None): PO10: Project Management and Finance: Apply knowledge and understanding of engineering management principles and economic decision-making and apply these to one’s own work, as a member and leader in a team, and to manage projects and in multidisciplinary environments.
+[46] (style=Body Text Report, align=None): PO11: Life-Long Learning: Recognize the need for, and have the preparation and ability for i) independent and life-long learning ii) adaptability to new and emerging technologies and iii) critical thinking in the broadest context of technological change. (WK8)
+[47] (style=Normal, align=CENTER (1)): PROGRAM SPECIFIC OUTCOMES
+[48] (style=Body Text Report, align=None): PSO1. Apply programming, problem-solving, and hardware integration skills with AI and data science to design intelligent, secure and efficient systems.
+[49] (style=Body Text Report, align=None): PSO2. Develop an AI-driven application by exploring optimized coding competencies using predictive modeling and data analytics technologies.
+[50] (style=Heading 1, align=None): ACKNOWLEDGEMENT
+[51] (style=Body Text Report, align=None): I thank the Almighty for giving me an opportunity to study in a prestigious institution and grace to complete this project successfully.
+[52] (style=Body Text Report, align=None): I also express my gratitude to our Chairperson Mr. R. Mohanram and Director Mr. R. Rajaram, Sri Eshwar College of Engineering for their endeavor to provide all the facilities we require and the interest they showed in the welfare of the students.
+[53] (style=Body Text Report, align=None): I wish to express my sincere thanks to Dr. Sudha Mohanram, the Principal & Joint Managing Trustee of our college for providing the necessary infrastructure facilities.
+[54] (style=Body Text Report, align=None): I express my sincere gratitude to Dr.G.Sathish Kumar the Head of the Department, Artificial Intelligence and Data Science, for his guidance and providing valuable suggestion and all necessary facilities at the right time for doing this project.
+[55] (style=Body Text Report, align=None): I express my gratitude and sincere thanks to my guide Ms.N.Pooranam, Assistant Professor, Dept. of Artificial Intelligence and Data Science, for his valuable suggestions and constant encouragement for successful completion of this project.
+[56] (style=Body Text Report, align=None): I would also extend my hearty thanks to my family members and all the friends who encouraged me to do this project successfully.
+[57] (style=Heading 1, align=None): ABSTRACT
+[58] (style=Normal, align=JUSTIFY (3)): Municipal grievance systems receive large volumes of citizen complaints in multiple languages, making manual classification and departmental routing inefficient. Language barriers, code-mixed expressions and inadequate urgency prioritization can delay complaint resolution, particularly for critical public safety issues. These challenges create a need for an automated approach that processes multilingual complaints and intelligently assigns them to appropriate departments.
+[59] (style=Normal, align=JUSTIFY (3)): This project presents an intelligent multilingual grievance redressal framework using NLP and ML techniques. Citizen complaints are processed through language identification, text normalization and feature extraction, then classified into eight municipal departments using a calibrated classification model. The system assesses urgency across four priority levels, explains classification decisions through keyword attribution, and routes uncertain complaints to a human review queue.
+[60] (style=Normal, align=JUSTIFY (3)): CivicRoute AI provides an efficient and transparent solution for municipal complaint management. Its lightweight architecture supports CPU-based inference, while confidence-based routing and officer feedback improve reliability. By combining multilingual processing, automated prioritization and human oversight, the framework offers a scalable approach to reducing manual workload and improving civic grievance resolution.
+[61] (style=Normal, align=JUSTIFY (3)): TABLE OF CONTENTS
+[62] (style=Heading 1, align=None): LIST OF FIGURES
+[63] (style=Heading 1, align=None): LIST OF ABBREVIATIONS
+[65] (style=Heading 1, align=None): CHAPTER 1
+INTRODUCTION
+[66] (style=Heading 2, align=None): 1.1	GENERAL
+[67] (style=Body Text Report, align=None):  The rapid growth of Artificial Intelligence (AI) and Machine Learning (ML) has significantly transformed modern public service management, particularly in processing citizen complaints and improving grievance redressal. Municipal authorities receive complaints involving sanitation, water supply, roads, electricity, and other civic services. Manually reviewing, categorizing, prioritizing, and assigning these grievances requires considerable human effort, is prone to delays, and becomes difficult when complaints are submitted in multiple languages. These challenges make intelligent grievance management systems essential for improving public service efficiency and citizen satisfaction.
+[68] (style=Body Text Report, align=None): CivicRoute AI is a multilingual grievance redressal and intelligent routing system designed to help citizens and municipal authorities manage civic complaints efficiently. It supports text-based and voice-based grievance submission across multiple Indian languages and code-mixed expressions. The system combines text preprocessing, language identification, machine learning classification, urgency assessment, and automated departmental routing to organize incoming complaints and assist municipal officers in resolving them effectively.
+[69] (style=Body Text Report, align=None): The application employs Natural Language Processing (NLP) techniques and a calibrated machine learning classifier to identify the appropriate municipal department for each grievance. It categorizes complaints into eight departments and evaluates their urgency across four priority levels: Low, Medium, High, and Critical. The system also identifies influential keywords behind classification decisions, making its predictions more understandable to municipal officers and supporting transparent grievance management.
+[70] (style=Body Text Report, align=None): A dedicated intelligent routing mechanism evaluates prediction confidence and directs uncertain or ambiguous complaints to a human review queue. Municipal officers can review classifications, correct routing decisions, and provide feedback for subsequent model retraining. Quality checks help prevent the deployment of models that fail to meet predefined performance thresholds. This approach combines automated processing with human supervision to improve reliability and support responsible decision-making.
+[71] (style=Body Text Report, align=None): CivicRoute AI emphasizes accessibility, computational efficiency, security, and transparency in public service delivery. Its lightweight machine learning pipeline supports CPU-based inference, while role-based access control, secure authentication, and audit logging help protect citizen information. By combining multilingual complaint processing, urgency prioritization, explainable predictions, and intelligent departmental routing, the system aims to reduce manual workload and facilitate timely, efficient, and accountable municipal grievance redressal.
+[72] (style=Body Text Report, align=None): 1.2	PROJECT OVERVIEW
+[73] (style=Body Text Report, align=None): CivicRoute AI: Multilingual Grievance Redressal and Intelligent Routing Engine is an AI-powered grievance management system developed to improve municipal complaint processing using Natural Language Processing (NLP) and Machine Learning (ML). The system accepts citizen grievances through text and voice inputs in multiple Indian languages and code-mixed expressions, automatically identifying the appropriate municipal department and urgency level. Each processed grievance is assigned a department classification, priority level, and confidence score, enabling municipal officers to understand and manage complaints efficiently.
+[74] (style=Body Text Report, align=None): Beyond automated classification, the project incorporates intelligent routing and human-in-the-loop verification to improve the reliability of grievance management. Complaints involving critical public safety concerns receive higher priority, while uncertain or ambiguous predictions are directed to a dedicated human review queue. The system also highlights influential keywords behind classification decisions, helping officers understand the factors contributing to each prediction and make informed corrections when necessary.
+[75] (style=Body Text Report, align=None): The core pipeline of the project, described in detail in this report, combines text preprocessing, language identification, multilingual processing, machine learning classification, urgency assessment, and confidence calibration. The implementation includes automated departmental routing, role-based access control, audit logging, and feedback-driven model retraining with predefined quality checks. The backend is developed using FastAPI, while the web interface is implemented using Next.js and TypeScript. Together, these components provide an integrated platform for accessible, transparent, and efficient municipal grievance redressal.
+[76] (style=Body Text Report, align=None): 1.3	OBJECTIVES OF THE PROJECT
+[77] (style=Body Text Report, align=None):  The main objectives of the CivicRoute AI project are listed below.
+[78] (style=Body Text Report, align=None): Multilingual Grievance Processing: To accept and process citizen complaints in multiple Indian languages and code-mixed expressions using Natural Language Processing techniques.
+[79] (style=Body Text Report, align=None): Automated Classification: To classify grievances into eight municipal departments using machine learning techniques and calibrated confidence scores.
+[80] (style=Body Text Report, align=None): Urgency Assessment: To identify complaint severity and assign appropriate priority levels ranging from Low to Critical.
+[81] (style=Body Text Report, align=None): Intelligent Routing: To automatically direct grievances to the appropriate departments while forwarding uncertain predictions to a human review queue.
+[82] (style=Body Text Report, align=None): Explainability and Reliability: To identify influential keywords behind classification decisions and support model improvement through officer feedback and quality checks.
+[83] (style=Body Text Report, align=None): Secure Complaint Management: To provide role-based access control, secure authentication, audit logging, and protection of sensitive citizen information.
+[84] (style=Body Text Report, align=None): Efficiency and Scalability: To reduce manual complaint handling, support CPU-based inference, and facilitate timely and transparent municipal grievance redressal.
+[85] (style=Body Text Report, align=None): 1.5	DATASET USED
+[86] (style=Body Text Report, align=None): The system uses a multilingual grievance dataset containing citizen complaints related to municipal services. The dataset includes complaint descriptions, department categories, and urgency-related information used to develop and evaluate the classification pipeline. The text is processed through cleaning, language identification, and feature extraction before being passed to the machine learning model. The dataset supports training, validation, and testing, enabling the system to classify grievances and assess prediction confidence.
+[87] (style=Body Text Report, align=None): In addition to the training data, the system incorporates a human feedback mechanism through which municipal officers can correct misclassified complaints. These corrections are stored for subsequent model retraining, and candidate models are evaluated against a predefined test set before promotion. This approach supports continuous improvement while maintaining quality checks during model updates.
+[88] (style=Body Text Report, align=None): 1.6	APPLICATIONS
+[89] (style=Body Text Report, align=None): The techniques implemented in CivicRoute AI can be applied in several practical situations.
+[90] (style=Body Text Report, align=None): Municipal Grievance Management: Classifying citizen complaints and routing them to the appropriate departments.
+[91] (style=Body Text Report, align=None): Emergency Prioritization: Identifying critical public safety issues and highlighting complaints requiring urgent attention.
+[92] (style=Body Text Report, align=None): Multilingual Public Services: Enabling citizens to submit grievances through text and voice in supported languages.
+[93] (style=Body Text Report, align=None): Administrative Support: Helping municipal officers review complaints, understand classification decisions, and correct routing errors.
+[94] (style=Body Text Report, align=None): Performance Improvement: Using officer feedback and model evaluation to improve classification reliability over time.
+[95] (style=Body Text Report, align=None): 1.7	ORGANIZATION OF THE REPORT
+[96] (style=Body Text Report, align=None): The remaining chapters of this report are organized as follows.
+[97] (style=Body Text Report, align=None): Chapter 2 – Literature Review: Reviews existing research on multilingual text processing, machine learning classification, grievance redressal, and intelligent complaint routing.
+[98] (style=Body Text Report, align=None): Chapter 3 – Problem Definition: Discusses existing grievance management systems and their disadvantages, and introduces the proposed system with its advantages.
+[99] (style=Body Text Report, align=None): Chapter 4 – System Study: Presents the economical, technical, and social feasibility of the project.
+[100] (style=Body Text Report, align=None): Chapter 5 – System Requirements Specification: Lists the software requirements and describes the technologies used in the implementation.
+[101] (style=Body Text Report, align=None): Chapter 6 – System Design: Explains the system architecture and data flow diagram of the proposed application.
+[102] (style=Body Text Report, align=None): Chapter 7 – System Implementation: Describes the system modules, multilingual processing pipeline, classification techniques, and intelligent routing mechanism.
+[103] (style=Body Text Report, align=None): Chapter 8 – System Testing and Maintenance: Covers unit, integration, functional, system, white box, and black box testing.
+[104] (style=Body Text Report, align=None): Chapter 9 – Future Enhancement and Conclusion: Discusses potential improvements and summarizes the project's contributions.
+[105] (style=Body Text Report, align=None): The appendices contain the application's source code and screenshots of its output screens. The references used in preparing the report are listed at the end.
+[115] (style=Body Text Report, align=None):                                          CHAPTER2
+                             LITERATURE REVIEW
+[116] (style=Body Text Report, align=None): Recent developments in Natural Language Processing (NLP) highlight the growing importance of machine learning techniques for automated text classification and multilingual information processing. Research demonstrates that computational language models improve information extraction by identifying meaningful patterns in unstructured textual data (Manning et al., 2008). In particular, text representation and classification methods enable automated systems to categorize citizen complaints and support efficient information management across public service departments.
+[117] (style=Body Text Report, align=None): Research on text classification highlights the effectiveness of statistical learning algorithms such as Support Vector Machines (SVM), which perform well in high-dimensional text classification tasks (Cortes & Vapnik, 1995). In parallel, feature engineering techniques such as Term Frequency–Inverse Document Frequency (TF-IDF) help identify informative words and phrases within grievance descriptions. Multilingual language processing further supports the analysis of regional languages and code-mixed expressions, enabling grievance management systems to serve citizens with diverse linguistic backgrounds.
+[118] (style=Body Text Report, align=None): Beyond classification, modern research emphasizes explainable Artificial Intelligence (XAI), confidence calibration, and human-in-the-loop decision-making to improve the transparency and reliability of automated systems. Confidence-based selective classification allows uncertain predictions to be reviewed by human operators rather than automatically processed without verification (Geifman & El-Yaniv, 2017). Similarly, feedback-driven learning and systematic model evaluation help maintain classification quality as new examples become available. These techniques are particularly relevant to public administration, where incorrect routing and delayed responses can affect essential municipal services.
+[119] (style=Body Text Report, align=None): Despite these developments, challenges persist in processing multilingual complaints, interpreting code-mixed language, identifying urgent public safety issues, and preventing incorrect departmental assignments. Addressing these challenges supports the architectural goals of CivicRoute AI, which combines multilingual grievance processing, urgency assessment, explainable classification, and intelligent routing with human oversight. The proposed system aims to provide a transparent, efficient, and reliable approach to municipal grievance redressal while supporting continuous improvement through officer feedback.
+[133] (style=Body Text Report, align=None):                                           CHAPTER3
+                              PROBLEM DEFINITION
+[134] (style=Heading 2, align=None): 3.1	EXISTING SYSTEM
+[135] (style=Body Text Report, align=None): In the current public service landscape, most municipal grievance management platforms offer limited functionalities such as basic complaint registration, manual categorization, or separate departmental assignment, without integrating them into a unified intelligent processing framework. These traditional systems often rely on manual review or predefined rules, increasing administrative workload and delaying complaint routing. Moreover, many systems provide limited support for multilingual complaints and code-mixed expressions, making it difficult to serve citizens from diverse linguistic backgrounds efficiently.
+[136] (style=Body Text Report, align=None): Additionally, existing grievance platforms may lack intelligent urgency assessment, prediction confidence evaluation, and transparent classification explanations. Consequently, critical public safety complaints may not receive appropriate attention, while ambiguous grievances can be assigned to incorrect departments. Hence, there is a strong need for an integrated, AI-powered grievance redressal platform that supports multilingual processing, automated departmental classification, urgency prioritization, explainable predictions, and human review within a secure and efficient application like CivicRoute AI.
+[137] (style=Heading 2, align=None): 3.2	DISADVANTAGES OF EXISTING SYSTEM
+[138] (style=Body Text Report, align=None): Heavy Reliance on Manual Processing: Existing systems require municipal officers to read, categorize, and assign numerous citizen complaints, increasing administrative workload and processing time.
+[139] (style=Body Text Report, align=None): Limited Multilingual Support: Traditional platforms often struggle to process regional languages and code-mixed expressions, creating communication barriers for citizens.
+[140] (style=Body Text Report, align=None): Inadequate Urgency Prioritization: Manual and rule-based systems may fail to identify critical public safety complaints promptly, delaying necessary departmental action.
+[141] (style=Body Text Report, align=None): Lack of Classification Explainability: Many automated systems provide limited explanations for their routing decisions, making it difficult for officers to verify predictions and correct misclassified grievances.
+[142] (style=Heading 2, align=None): 3.3	PROPOSED SYSTEM
+[143] (style=Body Text Report, align=None): The proposed system, CivicRoute AI: Multilingual Grievance Redressal and Intelligent Routing Engine, provides an integrated grievance management platform that addresses the limitations of existing systems. It uses Natural Language Processing (NLP) and machine learning techniques to process multilingual citizen complaints, identify the language, classify grievances into eight municipal departments, and assess urgency across four priority levels. Confidence calibration helps evaluate prediction reliability, enabling efficient and appropriate complaint routing.
+[144] (style=Body Text Report, align=None): CivicRoute AI also incorporates keyword-based explainability, allowing municipal officers to understand the factors influencing classification decisions. Its human review mechanism directs uncertain complaints for manual verification, while officer feedback supports model retraining under predefined quality checks. Developed using FastAPI and Next.js, the system combines automated processing, secure access control, and complaint tracking to provide an efficient, transparent, and reliable solution for municipal grievance redressal.
+[145] (style=Heading 2, align=None): 3.4	ADVANTAGES OF PROPOSED SYSTEM
+[146] (style=Body Text Report, align=None): Automated Multilingual Processing: Processes citizen grievances in multiple Indian languages and code-mixed expressions, reducing dependence on manual complaint classification.
+[147] (style=Body Text Report, align=None): Efficient Departmental Routing: Classifies complaints into eight municipal departments and assigns one of four urgency levels to support timely action.
+[148] (style=Body Text Report, align=None): Transparent Classification: Highlights influential keywords behind routing decisions, helping municipal officers understand and verify predictions.
+[149] (style=Body Text Report, align=None):  Reliable Human Review: Directs uncertain complaints to a dedicated review queue and supports model improvement through officer feedback and quality checks.
+[150] (style=Body Text Report, align=None): Secure Complaint Management: Combines CPU-based inference, role-based access control, secure authentication, and audit logging to support efficient and accountable grievance redressal.
+[151] (style=Heading 1, align=None): CHAPTER 4
+SYSTEM STUDY
+[152] (style=Heading 2, align=None): 4.1	FEASIBILITY STUDY
+[153] (style=Body Text Report, align=None): A feasibility study is conducted to evaluate the practicality, cost-effectiveness, and operational viability of the proposed CivicRoute AI system. It determines whether the project can be developed and implemented using available technologies and resources while meeting its intended objectives. The feasibility of this project is analyzed under three main categories: economic feasibility, technical feasibility, and social feasibility.
+[154] (style=Heading 3, align=None): 4.1.1	Economical Feasibility
+[155] (style=Body Text Report, align=None): A feasibility study is conducted to evaluate the practicality, cost-effectiveness, and operational viability of the proposed CivicRoute AI system. It determines whether the project can be developed and implemented using available technologies and resources while meeting its intended objectives. The feasibility of this project is analyzed under three main categories: economic feasibility, technical feasibility, and social feasibility.
+[156] (style=Heading 3, align=None): 4.1.2	Technical Feasibility
+[157] (style=Body Text Report, align=None): The CivicRoute AI system is technically feasible as it is developed using reliable and widely supported technologies such as Python, FastAPI, Next.js, TypeScript, and machine learning libraries. These technologies support multilingual text processing, automated grievance classification, urgency assessment, and intelligent departmental routing. The system's modular architecture enables independent management of complaint processing, confidence evaluation, human review, and model retraining. Since the machine learning pipeline supports CPU-based inference and the application uses established development frameworks, it is practical to deploy on compatible computing environments without requiring dedicated GPU hardware.
+[158] (style=Body Text Report, align=None): Furthermore, the system integrates a web-based interface with a backend API, enabling efficient communication between citizens and municipal administrators. Secure authentication and role-based access control help protect sensitive complaint information and restrict access to authorized users. The feedback mechanism allows municipal officers to correct classification errors and support future model improvements. The system also incorporates model evaluation and quality checks to maintain performance during retraining. Therefore, the technologies and architecture used in CivicRoute AI make the project technically practical, maintainable, and suitable for further development.
+[159] (style=Heading 3, align=None): 4.1.3	Social Feasibility
+[160] (style=Body Text Report, align=None): CivicRoute AI is socially feasible as it provides an accessible and user-friendly platform for submitting and managing civic grievances. It supports multilingual communication, assists municipal authorities in prioritizing urgent complaints, and promotes transparent grievance redressal through explainable classification. The system helps reduce manual workload and improves the accessibility of public services for citizens from diverse linguistic backgrounds. Its human review mechanism also supports responsible decision-making by allowing officers to verify uncertain predictions.
+[161] (style=Heading 1, align=None): CHAPTER 5
+SYSTEM REQUIREMENTS SPECIFICATION
+[162] (style=Heading 2, align=None): 5.1	SOFTWARE REQUIREMENTS
+[163] (style=Body Text Report, align=None):  Operating System: Windows 10 or higher / macOS / Linux (compatible operating systems).
+[164] (style=Body Text Report, align=None): Programming Language: Python 3.11 or above for backend development and machine learning; TypeScript for frontend development.
+[165] (style=Body Text Report, align=None): Framework: FastAPI for backend API development and Next.js for building the web-based user interface.
+[166] (style=Body Text Report, align=None): Libraries and Packages: Scikit-learn and PyTorch (machine learning and classification), Pandas and NumPy (data processing), SQLAlchemy (database interaction), and Tailwind CSS (frontend styling).
+[167] (style=Body Text Report, align=None): Development Environment: Visual Studio Code / PyCharm or other compatible development environments.
+[168] (style=Body Text Report, align=None): Package Manager: pip for Python dependencies and npm for frontend packages.
+[169] (style=Body Text Report, align=None): Execution Environment: Terminal / PowerShell / Bash for running the backend, frontend, and associated development commands.
+[170] (style=Heading 2, align=None): 5.2	SOFTWARE DESCRIPTION
+[171] (style=Body Text Report, align=None): The CivicRoute AI application is developed using Python as the core programming language due to its flexibility and extensive library support for machine learning and Natural Language Processing (NLP). The backend is built using FastAPI, which provides efficient API communication and grievance processing, while Next.js and TypeScript are used to develop an interactive web interface. Scikit-learn and PyTorch support machine learning operations, including text classification and confidence evaluation. Pandas and NumPy facilitate data preprocessing and numerical computations, while SQLAlchemy manages database interactions.
+[172] (style=Body Text Report, align=None): The software architecture follows a modular design, separating the frontend, backend, database, and machine learning components. This structure simplifies maintenance, testing, and future enhancements. Security features such as role-based access control, authentication, and audit logging help protect citizen information. Overall, the software provides an efficient, maintainable, and user-friendly platform for multilingual grievance management and intelligent departmental routing.
+[173] (style=Heading 1, align=None): CHAPTER 6
+SYSTEM DESIGN
+[174] (style=Body Text Report, align=None): The System Design phase defines how the proposed system will be structured and how its components will interact to achieve the desired functionality.
+[175] (style=Heading 2, align=None): 6.1	SYSTEM ARCHITECTURE
+[176] (style=Body Text Report, align=None): The proposed CivicRoute AI system begins with a Citizen Interaction Layer, where users submit grievances through text or voice inputs in supported languages. In the Backend Processing Layer, submitted complaints pass through language identification, text preprocessing, and multilingual processing modules. The Machine Learning Classification Engine categorizes grievances into eight municipal departments, while the Urgency Assessment Engine assigns one of four priority levels. The Confidence Evaluation and Explainability modules assess prediction reliability and identify influential keywords. Finally, the Intelligent Routing Engine directs complaints to the appropriate departments or forwards uncertain cases to the Human Review Queue, returning structured results to the user interface.
+[178] (style=Caption, align=None): Figure 6.1 System Architecture
+[179] (style=Heading 3, align=None): 6.1.1	Description of the System Architecture
+[180] (style=Body Text Report, align=None): Figure 6.1 presents the layered architecture of CivicRoute AI. The system is organized into three layers, namely the Data Ingestion Layer, the Machine Learning Engine, and the Presentation Layer. Data flows from the top of the diagram to the bottom, with each layer processing information before passing the results to the next stage. This separation keeps the components modular, allowing individual components such as the classification model or urgency assessment module to be modified without significantly affecting the remaining system.
+[181] (style=Body Text Report, align=None): Data Ingestion Layer: This layer serves as the entry point of the system. It receives citizen grievances through text and voice inputs in supported Indian languages and code-mixed expressions. The submitted information is collected and passed to the Machine Learning Engine for further processing.
+[182] (style=Body Text Report, align=None): Language Identification and Text Preprocessing: The first stage identifies the language of the submitted grievance and prepares the text for classification. Unicode-safe text cleaning and preprocessing help standardize the input while preserving meaningful complaint information.
+[183] (style=Body Text Report, align=None): Multilingual Processing and Feature Extraction: The processed grievance undergoes multilingual text processing to support classification across supported languages. Text features are extracted and transformed into a suitable representation for the machine learning classifier.
+[184] (style=Body Text Report, align=None): Department Classification Engine: The classification module predicts the appropriate department from eight municipal categories, including Sanitation, Water Supply, Roads and Infrastructure, Electricity, Public Health, Transport, Law and Order, and Revenue/Land.
+[185] (style=Body Text Report, align=None): Urgency Assessment and Explainability: The urgency assessment module assigns one of four priority levels: Low, Medium, High, or Critical. The confidence evaluation component assesses prediction reliability, while keyword attribution identifies important terms influencing classification decisions.
+[186] (style=Body Text Report, align=None): Intelligent Routing and Human Review: Based on the confidence score, grievances are routed to the appropriate department or forwarded to a human review queue when predictions are uncertain. Municipal officers can verify classifications, correct routing decisions, and provide feedback for subsequent model retraining.
+[187] (style=Body Text Report, align=None): Presentation Layer: The web interface provides separate facilities for citizens and municipal officers. Citizens can submit grievances and track their status, while officers can manage complaints, inspect priority levels, review uncertain predictions, and access administrative dashboards and audit records.
+[188] (style=Body Text Report, align=None): The architecture combines a FastAPI backend, a Next.js frontend, and a modular machine learning pipeline to support efficient grievance processing. Its layered design simplifies maintenance, testing, and future enhancements. Additional language support, improved classification models, and expanded analytical features can be incorporated without requiring a complete redesign of the application.
+[189] (style=Heading 2, align=None): 6.2	DATA FLOW DIAGRAM
+[190] (style=Body Text Report, align=None): The Data Flow Diagram (DFD) illustrates how citizen grievances move through different stages of the CivicRoute AI workflow. The process begins when a citizen submits a grievance through text or voice input in a supported language. The data is received by the backend and passed to the preprocessing module, where the text is cleaned, the language is identified, and the complaint is prepared for classification.
+[191] (style=Body Text Report, align=None): Next, the processed grievance flows into the machine learning classification engine, which identifies the appropriate municipal department. The urgency assessment module assigns a priority level, while the confidence evaluation component measures prediction reliability. Keyword attribution provides information about the terms influencing the classification decision. This information helps municipal officers understand the model's predictions and verify the assigned department when necessary.
+[192] (style=Body Text Report, align=None): The resulting classification is passed to the intelligent routing mechanism. High-confidence grievances are directed to the appropriate department, while uncertain or ambiguous complaints are forwarded to the human review queue for verification. Officer corrections are recorded as feedback and can support subsequent model retraining under predefined quality checks. This process helps improve classification reliability while preventing unverified predictions from being automatically routed.
+[193] (style=Body Text Report, align=None): Finally, the system presents the processed grievance information through the web interface, including department assignments, urgency levels, complaint status, and classification explanations. Citizens can track their submissions, while municipal officers can manage grievances, review uncertain predictions, and monitor complaint information through administrative dashboards. The system also maintains relevant audit records to support accountability and administrative monitoring. This structured data flow simplifies debugging, testing, and maintenance by allowing individual processing stages to be examined independently.
+[196] (style=Caption, align=None): Figure 6.2 Data Flow Diagram
+[197] (style=Heading 3, align=None): 6.2.1	Description of the Data Flow Diagram
+[198] (style=Body Text Report, align=None): Figure 6.2 shows the movement of data through CivicRoute AI as a sequence of processes connected by labelled data flows. The diagram begins with citizen grievance input, which contains complaint descriptions submitted through text or voice, and ends with the grievance results presented through the citizen and officer dashboards, including department assignments, priority levels, complaint status, and classification explanations.
+[199] (style=Body Text Report, align=None): Data Ingestion: Citizen grievances are received by the system through supported input methods. The flow labelled Submitted Grievance carries the complaint information to the language identification process.
+[200] (style=Body Text Report, align=None): Language Identification and Text Preprocessing: The submitted content is processed to identify the language and prepare the complaint text for classification. The output flow carries the identified language and processed text to the next stage.
+[201] (style=Body Text Report, align=None): Department Classification: The processed complaint is passed to the machine learning classifier, which predicts the appropriate department from eight municipal categories. The output flow is labelled Department Prediction.
+[202] (style=Body Text Report, align=None): Urgency Assessment: The system assigns an urgency level of Low, Medium, High, or Critical and evaluates the prediction confidence. The resulting priority and confidence information is passed to the intelligent routing mechanism.
+[203] (style=Body Text Report, align=None): Intelligent Routing and Output Generation: High-confidence complaints are routed to the appropriate department, while uncertain predictions are directed to the human review queue for officer verification. The final output includes department assignments, priority levels, complaint status, and keyword explanations, which are presented through the citizen and officer dashboards.
+[204] (style=Body Text Report, align=None): The diagram illustrates the sequential processing of grievances, followed by confidence-based routing into automated dispatch or human review. This modular structure makes individual processes easier to test and maintain. Intermediate results, such as processed complaint text, department predictions, and confidence scores, can also be examined when investigating classification or routing errors.
+[206] (style=Heading 1, align=None): CHAPTER 7
+SYSTEM IMPLEMENTATION
+[207] (style=Heading 2, align=None): 7.1	MODULES
+[208] (style=Body Text Report, align=None): Data Ingestion and Preprocessing: Accepts citizen grievances through text and voice inputs and prepares complaint text for further processing.
+[209] (style=Body Text Report, align=None): Multilingual Processing and Feature Extraction: Identifies supported languages, processes multilingual content, and extracts relevant textual features for classification.
+[210] (style=Body Text Report, align=None): Department Classification and Urgency Assessment: Classifies grievances into eight municipal departments and assigns one of four priority levels.
+[211] (style=Body Text Report, align=None): Confidence Evaluation and Intelligent Routing: Evaluates prediction confidence, explains classification decisions through keyword attribution, and routes uncertain complaints for human review.
+[212] (style=Body Text Report, align=None): Grievance Management and Dashboard: Provides complaint tracking, administrative dashboards, officer feedback, audit records, and support for model retraining.
+[213] (style=Heading 2, align=None): 7.2	MODULE DESCRIPTION
+[214] (style=Heading 3, align=None): 7.2.1	Data Ingestion & Normalization
+[215] (style=Body Text Report, align=None): The CivicRoute AI system accepts citizen grievances through text and voice inputs in supported Indian languages and code-mixed expressions. During preprocessing, submitted text is cleaned using Unicode-safe normalization and language identification techniques. Voice inputs are processed through the speech recognition pipeline to obtain textual representations. The normalized complaint text is then prepared for subsequent classification while preserving the original grievance information for reference and verification.
+[216] (style=Heading 3, align=None): 7.2.2	Multilingual Processing and Feature Engineering
+[217] (style=Body Text Report, align=None): Feature engineering converts normalized grievance descriptions into numerical representations suitable for machine learning classification. The system uses character and word n-gram features with Term Frequency–Inverse Document Frequency (TF-IDF) weighting to identify informative textual patterns. These features help distinguish complaints involving different municipal services while supporting variations in vocabulary, spelling, and colloquial expressions. The resulting feature vectors are passed to the classification model for departmental prediction.
+[218] (style=Heading 3, align=None): 7.2.3	Department Classification and Urgency Assessment
+[219] (style=Body Text Report, align=None): The department classification module uses a calibrated Linear Support Vector Classification (LinearSVC) model to categorize grievances into eight municipal departments. The classifier evaluates the processed textual features and predicts the most appropriate department. In parallel, the urgency assessment component examines relevant hazard indicators, temporal expressions, and contextual information to assign one of four priority levels: Low, Medium, High, or Critical. These predictions support efficient complaint prioritization and departmental routing.
+[220] (style=Heading 3, align=None): 7.2.4	Confidence Evaluation and Validation
+[221] (style=Body Text Report, align=None): The classification pipeline evaluates prediction confidence using calibration techniques to improve the interpretation of model outputs. The system applies a confidence threshold of 0.70 to determine whether a complaint can proceed through automated routing or requires human verification. Complaints with insufficient confidence are directed to the human review queue. Model performance is assessed using evaluation measures such as Macro-F1 score and accuracy, while regression checks help prevent candidate models from being promoted when they fail to satisfy predefined quality requirements.
+[222] (style=Heading 3, align=None): 7.2.5	Explainability and Grievance Visualization
+[223] (style=Body Text Report, align=None): The explainability module identifies influential words and phrases that contribute to departmental classification decisions. These keywords help municipal officers understand the reasoning behind predicted categories and verify whether the assigned department is appropriate. The web interface presents grievance details, department assignments, urgency levels, confidence information, and complaint status. Administrative dashboards also provide complaint monitoring, review-queue management, and relevant performance information to support effective grievance handling.
+[224] (style=Heading 3, align=None): 7.2.6	Algorithm
+[225] (style=Body Text Report, align=None): Receive a citizen grievance through text or voice input.
+[226] (style=Body Text Report, align=None): Extract textual content from voice input using the speech recognition pipeline when applicable.
+[227] (style=Body Text Report, align=None): Identify the language and preprocess the grievance text.
+[228] (style=Body Text Report, align=None): Apply multilingual processing and prepare the text for feature extraction.
+[229] (style=Body Text Report, align=None): Generate character and word n-gram features using TF-IDF representation.
+[230] (style=Body Text Report, align=None): Pass the extracted features to the trained LinearSVC classification model.
+[231] (style=Body Text Report, align=None): Predict the appropriate department from the eight municipal categories.
+[232] (style=Body Text Report, align=None): Assess the urgency level as Low, Medium, High, or Critical.
+[233] (style=Body Text Report, align=None): Calibrate prediction confidence and evaluate it against the threshold of 0.70.
+[234] (style=Body Text Report, align=None): Route high-confidence complaints to the appropriate department and send uncertain predictions to the human review queue.
+[235] (style=Body Text Report, align=None): Generate keyword-based explanations and display grievance information through the web interface.
+[236] (style=Body Text Report, align=None): Record officer corrections as feedback for subsequent model retraining and quality evaluation.
+[237] (style=Heading 1, align=None): CHAPTER 8
+SYSTEM TESTING AND MAINTENANCE
+[238] (style=Heading 2, align=None): 8.1	UNIT TESTING
+[239] (style=Body Text Report, align=None): Unit testing checks individual modules of the CivicRoute AI system, such as text preprocessing, language identification, department classification, urgency assessment, and confidence evaluation, to ensure they function correctly in isolation. It helps detect errors early and improves the overall reliability of the grievance processing pipeline. Automated test functions verify that empty complaints, invalid inputs, authentication failures, and uncertain predictions are handled appropriately. These tests also validate access control and confidence-based routing to ensure that complaints are processed securely and directed through the correct workflow.
+[240] (style=Heading 2, align=None): 8.2	INTEGRATION TESTING
+[241] (style=Body Text Report, align=None): Integration testing ensures that all components, including data ingestion, preprocessing, department classification, urgency assessment, and keyword extraction, work smoothly together. It verifies data flow between modules, confirming that processed grievance data is compatible with the classification and routing components. It also checks confidence-based routing and human review to ensure complaints reach the appropriate departments.
+[242] (style=Heading 2, align=None): 8.3	FUNCTIONAL TESTING
+[243] (style=Body Text Report, align=None): Functional testing ensures that the CivicRoute AI system meets all defined grievance processing requirements. Outputs from department classification, urgency assessment, confidence evaluation, and keyword attribution are validated against expected results. Dashboard features, including complaint submission, department routing, urgency display, and status tracking, are tested to confirm accurate and reliable execution.
+[244] (style=Heading 2, align=None): 8.4	SYSTEM TESTING
+[245] (style=Body Text Report, align=None): System testing evaluates the complete CivicRoute AI application as an end-to-end grievance redressal framework. It ensures that all integrated modules function together effectively through the web interface. The goal is to validate processing performance, resource consumption, classification reliability, and routing accuracy under varying complaint loads. Testing confirms that the final system satisfies the defined technical requirements and operates reliably on standard hardware.
+[246] (style=Heading 2, align=None): 8.5	WHITE BOX TESTING
+[247] (style=Body Text Report, align=None): White box testing examines the internal logic, processing steps, and code structure of the CivicRoute AI application. It focuses on verifying text preprocessing, feature dimensions during TF-IDF vectorization, confidence threshold checks, and classification logic. Developers inspect exception handling and input validation to ensure that algorithms execute correctly without unhandled runtime errors or processing failures.
+[248] (style=Heading 2, align=None): 8.6	BLACK BOX TESTING
+[249] (style=Body Text Report, align=None): Black box testing evaluates the functional behavior of CivicRoute AI without examining its internal code implementation. Testers focus on input and output verification, checking that submitting multilingual text or voice complaints produces appropriate department classifications, urgency levels, and keyword explanations. The system is also tested to ensure that uncertain predictions are directed to human review and that complaint information is displayed correctly through the dashboard.
+[250] (style=Heading 1, align=None): CHAPTER 9
+FUTURE ENHANCEMENT AND CONCLUSION
+[251] (style=Heading 2, align=None): 9.1	FUTURE ENHANCEMENT
+[252] (style=Body Text Report, align=None):  Advanced Semantic Embedding Integration: The system can be enhanced by incorporating transformer-based embeddings, such as Sentence-BERT, to better understand the semantic meaning of multilingual complaints and improve classification accuracy for varied expressions and synonyms.
+[253] (style=Body Text Report, align=None): Real-Time Grievance Monitoring: Future versions can integrate real-time complaint monitoring and notification mechanisms to help municipal officers identify emerging civic issues, track urgent grievances, and respond more quickly to critical public concerns.
+[254] (style=Body Text Report, align=None): Automated Grievance Summarization: The system can incorporate lightweight Large Language Models (LLMs) to generate concise summaries of citizen complaints, helping municipal officers understand reported issues and prioritize appropriate actions efficiently.
+[255] (style=Body Text Report, align=None): Expanded Multilingual Support: Extending language processing capabilities to additional regional languages and code-mixed expressions will improve accessibility, enabling more citizens to submit complaints in their preferred languages.
+[256] (style=Heading 2, align=None): 9.2	CONCLUSION
+[257] (style=Body Text Report, align=None): The CivicRoute AI system provides an efficient, practical framework for multilingual municipal grievance classification, urgency assessment, and intelligent departmental routing. It integrates text preprocessing, language identification, machine learning classification, confidence evaluation, and dashboard visualization to support automated complaint management. By incorporating explainable predictions, human review for uncertain complaints, and secure grievance handling, CivicRoute AI helps reduce manual workload and improve administrative efficiency. With planned enhancements such as advanced semantic embeddings, real-time grievance monitoring, and expanded multilingual support, the system offers a strong foundation for accessible, reliable, and intelligent civic grievance redressal.
+[259] (style=Heading 1, align=None): APPENDIX 1
+SOURCE CODE
+[260] (style=Normal, align=None): api/server.py
+[262] (style=Code Listing, align=None): """Admin Complaint Operations: filtering, triage, department override feedback, analytics, and metrics."""
+[263] (style=Code Listing, align=None): import json
+[264] (style=Code Listing, align=None): from pathlib import Path
+[265] (style=Code Listing, align=None): from typing import List, Optional, Dict, Any
+[266] (style=Code Listing, align=None): from fastapi import APIRouter, Depends, HTTPException, status, Query
+[267] (style=Code Listing, align=None): from pydantic import BaseModel, ConfigDict
+[268] (style=Code Listing, align=None): from sqlalchemy.orm import Session
+[269] (style=Code Listing, align=None): from sqlalchemy import func
+[271] (style=Code Listing, align=None): from backend.db.database import get_db
+[272] (style=Code Listing, align=None): from backend.db.models import User, Complaint, AuditLog, FeedbackRecord
+[273] (style=Code Listing, align=None): from backend.api.deps import require_admin
+[274] (style=Code Listing, align=None): from backend.core.config import ROOT_DIR
+[275] (style=Code Listing, align=None): from backend.core.logging import logger
+[276] (style=Code Listing, align=None): from ml.config import REPORTS_DIR, DEPARTMENTS, PRIORITY_LEVELS
+[278] (style=Code Listing, align=None): router = APIRouter(prefix="/admin", tags=["Admin Grievance Redressal"])
+[280] (style=Code Listing, align=None): class ComplaintAdminResponse(BaseModel):
+[281] (style=Code Listing, align=None):     id: str
+[282] (style=Code Listing, align=None):     citizen_id: int
+[283] (style=Code Listing, align=None):     citizen_email: Optional[str] = None
+[284] (style=Code Listing, align=None):     original_text: str
+[285] (style=Code Listing, align=None):     location_ward: Optional[str]
+[286] (style=Code Listing, align=None):     detected_language: str
+[287] (style=Code Listing, align=None):     transcript: Optional[str]
+[288] (style=Code Listing, align=None):     translation: Optional[str]
+[289] (style=Code Listing, align=None):     predicted_department: Optional[str]
+[290] (style=Code Listing, align=None):     department_confidence: Optional[float]
+[291] (style=Code Listing, align=None):     predicted_priority: Optional[str]
+[292] (style=Code Listing, align=None):     priority_confidence: Optional[float]
+[293] (style=Code Listing, align=None):     explanation_tokens: Optional[str]
+[294] (style=Code Listing, align=None):     department_override: Optional[str]
+[295] (style=Code Listing, align=None):     override_note: Optional[str]
+[296] (style=Code Listing, align=None):     status: str
+[297] (style=Code Listing, align=None):     needs_review: bool
+[298] (style=Code Listing, align=None):     created_at: str
+[299] (style=Code Listing, align=None):     updated_at: str
+[301] (style=Code Listing, align=None):     model_config = ConfigDict(from_attributes=True)
+[303] (style=Code Listing, align=None): class ComplaintUpdateRequest(BaseModel):
+[304] (style=Code Listing, align=None):     status: Optional[str] = None  # "New", "Assigned", "In Progress", "Resolved"
+[305] (style=Code Listing, align=None):     department_override: Optional[str] = None
+[306] (style=Code Listing, align=None):     override_note: Optional[str] = None
+[308] (style=Code Listing, align=None): class PaginatedComplaintsResponse(BaseModel):
+[309] (style=Code Listing, align=None):     items: List[ComplaintAdminResponse]
+[310] (style=Code Listing, align=None):     total: int
+[311] (style=Code Listing, align=None):     page: int
+[312] (style=Code Listing, align=None):     page_size: int
+[313] (style=Code Listing, align=None):     total_pages: int
+[315] (style=Code Listing, align=None): @router.get("/complaints", response_model=PaginatedComplaintsResponse)
+[316] (style=Code Listing, align=None): def get_admin_complaints(
+[317] (style=Code Listing, align=None):     department: Optional[str] = Query(None),
+[318] (style=Code Listing, align=None):     priority: Optional[str] = Query(None),
+[319] (style=Code Listing, align=None):     status: Optional[str] = Query(None),
+[320] (style=Code Listing, align=None):     language: Optional[str] = Query(None),
+[321] (style=Code Listing, align=None):     needs_review: Optional[bool] = Query(None),
+[322] (style=Code Listing, align=None):     search: Optional[str] = Query(None),
+[323] (style=Code Listing, align=None):     page: int = Query(1, ge=1),
+[324] (style=Code Listing, align=None):     page_size: int = Query(20, ge=1, le=100),
+[325] (style=Code Listing, align=None):     current_admin: User = Depends(require_admin),
+[326] (style=Code Listing, align=None):     db: Session = Depends(get_db)
+[327] (style=Code Listing, align=None): ):
+[328] (style=Code Listing, align=None):     """
+[329] (style=Code Listing, align=None):     Search and filter live citizen grievances with pagination.
+[330] (style=Code Listing, align=None):     """
+[331] (style=Code Listing, align=None):     query = db.query(Complaint)
+[333] (style=Code Listing, align=None):     if department:
+[334] (style=Code Listing, align=None):         query = query.filter(
+[335] (style=Code Listing, align=None):             (Complaint.department_override == department) | 
+[336] (style=Code Listing, align=None):             ((Complaint.department_override == None) & (Complaint.predicted_department == department))
+[337] (style=Code Listing, align=None):         )
+[338] (style=Code Listing, align=None):     if priority:
+[339] (style=Code Listing, align=None):         query = query.filter(Complaint.predicted_priority == priority)
+[340] (style=Code Listing, align=None):     if status:
+[341] (style=Code Listing, align=None):         query = query.filter(Complaint.status == status)
+[342] (style=Code Listing, align=None):     if language:
+[343] (style=Code Listing, align=None):         query = query.filter(Complaint.detected_language == language)
+[344] (style=Code Listing, align=None):     if needs_review is not None:
+[345] (style=Code Listing, align=None):         query = query.filter(Complaint.needs_review == needs_review)
+[346] (style=Code Listing, align=None):     if search:
+[347] (style=Code Listing, align=None):         s = f"%{search.strip()}%"
+[348] (style=Code Listing, align=None):         query = query.filter(
+[349] (style=Code Listing, align=None):             (Complaint.id.ilike(s)) |
+[350] (style=Code Listing, align=None):             (Complaint.original_text.ilike(s)) |
+[351] (style=Code Listing, align=None):             (Complaint.translation.ilike(s)) |
+[352] (style=Code Listing, align=None):             (Complaint.location_ward.ilike(s))
+[353] (style=Code Listing, align=None):         )
+[355] (style=Code Listing, align=None):     total = query.count()
+[356] (style=Code Listing, align=None):     items = query.order_by(Complaint.created_at.desc()).offset((page - 1) * page_size).limit(page_size).all()
+[358] (style=Code Listing, align=None):     # Pre-fetch citizen emails
+[359] (style=Code Listing, align=None):     citizen_ids = list(set(c.citizen_id for c in items))
+[360] (style=Code Listing, align=None):     users = db.query(User).filter(User.id.in_(citizen_ids)).all()
+[361] (style=Code Listing, align=None):     user_map = {u.id: u.email for u in users}
+[363] (style=Code Listing, align=None):     res_items = []
+[364] (style=Code Listing, align=None):     for c in items:
+[365] (style=Code Listing, align=None):         res_items.append(ComplaintAdminResponse(
+[366] (style=Code Listing, align=None):             id=c.id,
+[367] (style=Code Listing, align=None):             citizen_id=c.citizen_id,
+[368] (style=Code Listing, align=None):             citizen_email=user_map.get(c.citizen_id, "Unknown"),
+[369] (style=Code Listing, align=None):             original_text=c.original_text,
+[370] (style=Code Listing, align=None):             location_ward=c.location_ward,
+[371] (style=Code Listing, align=None):             detected_language=c.detected_language,
+[372] (style=Code Listing, align=None):             transcript=c.transcript,
+[373] (style=Code Listing, align=None):             translation=c.translation,
+[374] (style=Code Listing, align=None):             predicted_department=c.predicted_department,
+[375] (style=Code Listing, align=None):             department_confidence=c.department_confidence,
+[376] (style=Code Listing, align=None):             predicted_priority=c.predicted_priority,
+[377] (style=Code Listing, align=None):             priority_confidence=c.priority_confidence,
+[378] (style=Code Listing, align=None):             explanation_tokens=c.explanation_tokens,
+[379] (style=Code Listing, align=None):             department_override=c.department_override,
+[380] (style=Code Listing, align=None):             override_note=c.override_note,
+[381] (style=Code Listing, align=None):             status=c.status,
+[382] (style=Code Listing, align=None):             needs_review=c.needs_review,
+[383] (style=Code Listing, align=None):             created_at=c.created_at.isoformat(),
+[384] (style=Code Listing, align=None):             updated_at=c.updated_at.isoformat()
+[385] (style=Code Listing, align=None):         ))
+[387] (style=Code Listing, align=None):     total_pages = max(1, (total + page_size - 1) // page_size)
+[388] (style=Code Listing, align=None):     return PaginatedComplaintsResponse(
+[389] (style=Code Listing, align=None):         items=res_items,
+[390] (style=Code Listing, align=None):         total=total,
+[391] (style=Code Listing, align=None):         page=page,
+[392] (style=Code Listing, align=None):         page_size=page_size,
+[393] (style=Code Listing, align=None):         total_pages=total_pages
+[394] (style=Code Listing, align=None):     )
+[396] (style=Code Listing, align=None): @router.patch("/complaints/{complaint_id}", response_model=ComplaintAdminResponse)
+[397] (style=Code Listing, align=None): def update_complaint(
+[398] (style=Code Listing, align=None):     complaint_id: str,
+[399] (style=Code Listing, align=None):     req: ComplaintUpdateRequest,
+[400] (style=Code Listing, align=None):     current_admin: User = Depends(require_admin),
+[401] (style=Code Listing, align=None):     db: Session = Depends(get_db)
+[402] (style=Code Listing, align=None): ):
+[403] (style=Code Listing, align=None):     """
+[404] (style=Code Listing, align=None):     Updates status and/or overrides department routing.
+[405] (style=Code Listing, align=None):     Every department override is logged as labeled Feedback for continuous ML retraining.
+[406] (style=Code Listing, align=None):     """
+[407] (style=Code Listing, align=None):     complaint = db.query(Complaint).filter(Complaint.id == complaint_id).first()
+[408] (style=Code Listing, align=None):     if not complaint:
+[409] (style=Code Listing, align=None):         raise HTTPException(
+[410] (style=Code Listing, align=None):             status_code=status.HTTP_404_NOT_FOUND,
+[411] (style=Code Listing, align=None):             detail=f"Complaint with ID '{complaint_id}' was not found."
+[412] (style=Code Listing, align=None):         )
+[414] (style=Code Listing, align=None):     # 1. Handle Department Override
+[415] (style=Code Listing, align=None):     if req.department_override and req.department_override != complaint.predicted_department:
+[416] (style=Code Listing, align=None):         orig_pred = complaint.predicted_department
+[417] (style=Code Listing, align=None):         complaint.department_override = req.department_override
+[418] (style=Code Listing, align=None):         complaint.override_note = req.override_note
+[419] (style=Code Listing, align=None):         complaint.needs_review = False  # Resolved by human administrator
+[421] (style=Code Listing, align=None):         # Save to FeedbackRecord for offline retraining
+[422] (style=Code Listing, align=None):         fb = FeedbackRecord(
+[423] (style=Code Listing, align=None):             complaint_id=complaint.id,
+[424] (style=Code Listing, align=None):             original_text=complaint.original_text,
+[425] (style=Code Listing, align=None):             detected_language=complaint.detected_language,
+[426] (style=Code Listing, align=None):             predicted_dept=orig_pred or "Unknown",
+[427] (style=Code Listing, align=None):             corrected_dept=req.department_override,
+[428] (style=Code Listing, align=None):             predicted_prio=complaint.predicted_priority,
+[429] (style=Code Listing, align=None):             confidence=complaint.department_confidence,
+[430] (style=Code Listing, align=None):             admin_id=current_admin.id,
+[431] (style=Code Listing, align=None):             note=req.override_note
+[432] (style=Code Listing, align=None):         )
+[433] (style=Code Listing, align=None):         db.add(fb)
+[435] (style=Code Listing, align=None):         # Record in AuditLog
+[436] (style=Code Listing, align=None):         audit = AuditLog(
+[437] (style=Code Listing, align=None):             admin_id=current_admin.id,
+[438] (style=Code Listing, align=None):             action="OVERRIDE_COMPLAINT_DEPARTMENT",
+[439] (style=Code Listing, align=None):             target_type="COMPLAINT",
+[440] (style=Code Listing, align=None):             target_id=complaint.id,
+[441] (style=Code Listing, align=None):             details=json.dumps({
+[442] (style=Code Listing, align=None):                 "from_department": orig_pred,
+[443] (style=Code Listing, align=None):                 "to_department": req.department_override,
+[444] (style=Code Listing, align=None):                 "note": req.override_note
+[445] (style=Code Listing, align=None):             })
+[446] (style=Code Listing, align=None):         )
+[447] (style=Code Listing, align=None):         db.add(audit)
+[448] (style=Code Listing, align=None):         logger.info(f"Admin '{current_admin.email}' overrode complaint {complaint_id}: {orig_pred} -> {req.department_override}")
+[450] (style=Code Listing, align=None):     # 2. Handle Status Update
+[451] (style=Code Listing, align=None):     if req.status and req.status != complaint.status:
+[452] (style=Code Listing, align=None):         old_status = complaint.status
+[453] (style=Code Listing, align=None):         complaint.status = req.status
+[455] (style=Code Listing, align=None):         audit = AuditLog(
+[456] (style=Code Listing, align=None):             admin_id=current_admin.id,
+[457] (style=Code Listing, align=None):             action="UPDATE_COMPLAINT_STATUS",
+[458] (style=Code Listing, align=None):             target_type="COMPLAINT",
+[459] (style=Code Listing, align=None):             target_id=complaint.id,
+[460] (style=Code Listing, align=None):             details=json.dumps({"from_status": old_status, "to_status": req.status})
+[461] (style=Code Listing, align=None):         )
+[462] (style=Code Listing, align=None):         db.add(audit)
+[463] (style=Code Listing, align=None):         logger.info(f"Admin '{current_admin.email}' updated status of complaint {complaint_id}: {old_status} -> {req.status}")
+[465] (style=Code Listing, align=None):     db.commit()
+[466] (style=Code Listing, align=None):     db.refresh(complaint)
+[468] (style=Code Listing, align=None):     # Fetch citizen email
+[469] (style=Code Listing, align=None):     citizen = db.query(User).filter(User.id == complaint.citizen_id).first()
+[470] (style=Code Listing, align=None):     email = citizen.email if citizen else "Unknown"
+[472] (style=Code Listing, align=None):     return ComplaintAdminResponse(
+[473] (style=Code Listing, align=None):         id=complaint.id,
+[474] (style=Code Listing, align=None):         citizen_id=complaint.citizen_id,
+[475] (style=Code Listing, align=None):         citizen_email=email,
+[476] (style=Code Listing, align=None):         original_text=complaint.original_text,
+[477] (style=Code Listing, align=None):         location_ward=complaint.location_ward,
+[478] (style=Code Listing, align=None):         detected_language=complaint.detected_language,
+[479] (style=Code Listing, align=None):         transcript=complaint.transcript,
+[480] (style=Code Listing, align=None):         translation=complaint.translation,
+[481] (style=Code Listing, align=None):         predicted_department=complaint.predicted_department,
+[482] (style=Code Listing, align=None):         department_confidence=complaint.department_confidence,
+[483] (style=Code Listing, align=None):         predicted_priority=complaint.predicted_priority,
+[484] (style=Code Listing, align=None):         priority_confidence=complaint.priority_confidence,
+[485] (style=Code Listing, align=None):         explanation_tokens=complaint.explanation_tokens,
+[486] (style=Code Listing, align=None):         department_override=complaint.department_override,
+[487] (style=Code Listing, align=None):         override_note=complaint.override_note,
+[488] (style=Code Listing, align=None):         status=complaint.status,
+[489] (style=Code Listing, align=None):         needs_review=complaint.needs_review,
+[490] (style=Code Listing, align=None):         created_at=complaint.created_at.isoformat(),
+[491] (style=Code Listing, align=None):         updated_at=complaint.updated_at.isoformat()
+[492] (style=Code Listing, align=None):     )
+[494] (style=Code Listing, align=None): @router.get("/analytics")
+[495] (style=Code Listing, align=None): def get_admin_analytics(
+[496] (style=Code Listing, align=None):     current_admin: User = Depends(require_admin),
+[497] (style=Code Listing, align=None):     db: Session = Depends(get_db)
+[498] (style=Code Listing, align=None): ):
+[499] (style=Code Listing, align=None):     """
+[500] (style=Code Listing, align=None):     Returns high-level KPI cards and department/priority distribution.
+[501] (style=Code Listing, align=None):     4 count cards: Total, New, High/Critical, Needs review.
+[502] (style=Code Listing, align=None):     """
+[503] (style=Code Listing, align=None):     total = db.query(Complaint).count()
+[504] (style=Code Listing, align=None):     new_count = db.query(Complaint).filter(Complaint.status == "New").count()
+[505] (style=Code Listing, align=None):     high_critical = db.query(Complaint).filter(Complaint.predicted_priority.in_(["High", "Critical"])).count()
+[506] (style=Code Listing, align=None):     needs_review = db.query(Complaint).filter(Complaint.needs_review == True, Complaint.status != "Resolved").count()
+[508] (style=Code Listing, align=None):     # Department breakdown (using override if set, else predicted)
+[509] (style=Code Listing, align=None):     dept_counts = {d: 0 for d in DEPARTMENTS}
+[510] (style=Code Listing, align=None):     raw_dept_counts = db.query(
+[511] (style=Code Listing, align=None):         func.coalesce(Complaint.department_override, Complaint.predicted_department),
+[512] (style=Code Listing, align=None):         func.count(Complaint.id)
+[513] (style=Code Listing, align=None):     ).group_by(func.coalesce(Complaint.department_override, Complaint.predicted_department)).all()
+[515] (style=Code Listing, align=None):     for dept, count in raw_dept_counts:
+[516] (style=Code Listing, align=None):         if dept in dept_counts:
+[517] (style=Code Listing, align=None):             dept_counts[dept] = count
+[519] (style=Code Listing, align=None):     # Priority breakdown
+[520] (style=Code Listing, align=None):     prio_counts = {p: 0 for p in PRIORITY_LEVELS}
+[521] (style=Code Listing, align=None):     raw_prio_counts = db.query(
+[522] (style=Code Listing, align=None):         Complaint.predicted_priority,
+[523] (style=Code Listing, align=None):         func.count(Complaint.id)
+[524] (style=Code Listing, align=None):     ).group_by(Complaint.predicted_priority).all()
+[526] (style=Code Listing, align=None):     for prio, count in raw_prio_counts:
+[527] (style=Code Listing, align=None):         if prio in prio_counts:
+[528] (style=Code Listing, align=None):             prio_counts[prio] = count
+[530] (style=Code Listing, align=None):     return {
+[531] (style=Code Listing, align=None):         "kpi_cards": {
+[532] (style=Code Listing, align=None):             "total_complaints": total,
+[533] (style=Code Listing, align=None):             "new_complaints": new_count,
+[534] (style=Code Listing, align=None):             "high_critical_complaints": high_critical,
+[535] (style=Code Listing, align=None):             "needs_review_complaints": needs_review
+[536] (style=Code Listing, align=None):         },
+[537] (style=Code Listing, align=None):         "department_distribution": dept_counts,
+[538] (style=Code Listing, align=None):         "priority_distribution": prio_counts
+[539] (style=Code Listing, align=None):     }
+[541] (style=Code Listing, align=None): @router.get("/review-queue", response_model=List[ComplaintAdminResponse])
+[542] (style=Code Listing, align=None): def get_review_queue(
+[543] (style=Code Listing, align=None):     current_admin: User = Depends(require_admin),
+[544] (style=Code Listing, align=None):     db: Session = Depends(get_db)
+[545] (style=Code Listing, align=None): ):
+[546] (style=Code Listing, align=None):     """
+[547] (style=Code Listing, align=None):     Retrieves low-confidence complaints (needs_review == True) awaiting manual human triage.
+[548] (style=Code Listing, align=None):     """
+[549] (style=Code Listing, align=None):     complaints = db.query(Complaint).filter(
+[550] (style=Code Listing, align=None):         Complaint.needs_review == True,
+[551] (style=Code Listing, align=None):         Complaint.status != "Resolved"
+[552] (style=Code Listing, align=None):     ).order_by(Complaint.created_at.desc()).all()
+[554] (style=Code Listing, align=None):     # Pre-fetch citizen emails
+[555] (style=Code Listing, align=None):     citizen_ids = list(set(c.citizen_id for c in complaints))
+[556] (style=Code Listing, align=None):     users = db.query(User).filter(User.id.in_(citizen_ids)).all()
+[557] (style=Code Listing, align=None):     user_map = {u.id: u.email for u in users}
+[559] (style=Code Listing, align=None):     return [
+[560] (style=Code Listing, align=None):         ComplaintAdminResponse(
+[561] (style=Code Listing, align=None):             id=c.id,
+[562] (style=Code Listing, align=None):             citizen_id=c.citizen_id,
+[563] (style=Code Listing, align=None):             citizen_email=user_map.get(c.citizen_id, "Unknown"),
+[564] (style=Code Listing, align=None):             original_text=c.original_text,
+[565] (style=Code Listing, align=None):             location_ward=c.location_ward,
+[566] (style=Code Listing, align=None):             detected_language=c.detected_language,
+[567] (style=Code Listing, align=None):             transcript=c.transcript,
+[568] (style=Code Listing, align=None):             translation=c.translation,
+[569] (style=Code Listing, align=None):             predicted_department=c.predicted_department,
+[570] (style=Code Listing, align=None):             department_confidence=c.department_confidence,
+[571] (style=Code Listing, align=None):             predicted_priority=c.predicted_priority,
+[572] (style=Code Listing, align=None):             priority_confidence=c.priority_confidence,
+[573] (style=Code Listing, align=None):             explanation_tokens=c.explanation_tokens,
+[574] (style=Code Listing, align=None):             department_override=c.department_override,
+[575] (style=Code Listing, align=None):             override_note=c.override_note,
+[576] (style=Code Listing, align=None):             status=c.status,
+[577] (style=Code Listing, align=None):             needs_review=c.needs_review,
+[578] (style=Code Listing, align=None):             created_at=c.created_at.isoformat(),
+[579] (style=Code Listing, align=None):             updated_at=c.updated_at.isoformat()
+[580] (style=Code Listing, align=None):         )
+[581] (style=Code Listing, align=None):         for c in complaints
+[582] (style=Code Listing, align=None):     ]
+[584] (style=Code Listing, align=None): @router.get("/metrics")
+[585] (style=Code Listing, align=None): def get_saved_metrics(
+[586] (style=Code Listing, align=None):     current_admin: User = Depends(require_admin)
+[587] (style=Code Listing, align=None): ):
+[588] (style=Code Listing, align=None):     """
+[589] (style=Code Listing, align=None):     Reads and serves the saved evaluation benchmark reports from ml/reports/*.json.
+[590] (style=Code Listing, align=None):     """
+[591] (style=Code Listing, align=None):     metric_files = {
+[592] (style=Code Listing, align=None):         "experiments": "experiments.json",
+[593] (style=Code Listing, align=None):         "department": "department_metrics.json",
+[594] (style=Code Listing, align=None):         "priority": "priority_metrics.json",
+[595] (style=Code Listing, align=None):         "calibration": "calibration_metrics.json",
+[596] (style=Code Listing, align=None):         "selective": "selective_prediction.json",
+[597] (style=Code Listing, align=None):         "language_matrix": "language_department_matrix.json",
+[598] (style=Code Listing, align=None):         "robustness": "robustness_metrics.json",
+[599] (style=Code Listing, align=None):         "efficiency": "efficiency_metrics.json",
+[600] (style=Code Listing, align=None):         "error_analysis": "error_analysis.json",
+[601] (style=Code Listing, align=None):         "pipeline": "pipeline_metrics.json"
+[602] (style=Code Listing, align=None):     }
+[604] (style=Code Listing, align=None):     results = {}
+[605] (style=Code Listing, align=None):     for key, filename in metric_files.items():
+[606] (style=Code Listing, align=None):         file_path = REPORTS_DIR / filename
+[607] (style=Code Listing, align=None):         if file_path.exists():
+[608] (style=Code Listing, align=None):             with open(file_path, "r", encoding="utf-8") as f:
+[609] (style=Code Listing, align=None):                 results[key] = json.load(f)
+[610] (style=Code Listing, align=None):         else:
+[611] (style=Code Listing, align=None):             results[key] = None
+[613] (style=Code Listing, align=None):     return results
+[614] (style=Heading 1, align=None): APPENDIX 2
+SCREENSHOTS
+[616] (style=Caption, align=None): Figure A2.1 Main Menu and Execution Interface
+[617] (style=Normal, align=None): Displays the main dashboard summarizing overall corpus discovery metrics, including processed article counts, discovered topics, relationship links, and duplicate counts.
+[620] (style=Caption, align=None): Figure A2.2 Model Evaluation and Performance Metrics Page
+[621] (style=Caption, align=LEFT (0)): Presents the mathematical evaluation dashboard assessing clustering performance via Silhouette Score, Davies-Bouldin Index, Calinski-Harabasz, and Cluster Entropy.
+[623] (style=Heading 1, align=None): REFERENCES
+[624] (style=List Paragraph, align=None): Cortes, C., & Vapnik, V. (1995). Support-vector networks. Machine Learning, 20, 273–297. https://doi.org/10.1007/BF00994018
+[625] (style=List Paragraph, align=None): Geifman, Y., & El-Yaniv, R. (2017). Selective classification for deep neural networks. Advances in Neural Information Processing Systems, 30.
+[626] (style=List Paragraph, align=None): Jurafsky, D., & Martin, J. H. (2023). Speech and Language Processing (3rd ed., draft). Stanford University. https://web.stanford.edu/~jurafsky/slp3/
+[627] (style=List Paragraph, align=None): Manning, C. D., Raghavan, P., & Schütze, H. (2008). Introduction to Information Retrieval. Cambridge University Press. https://nlp.stanford.edu/IR-book/
+[628] (style=List Paragraph, align=None): Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, E. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12, 2825–2830. https://jmlr.org/papers/v12/pedregosa11a.html
+[629] (style=List Paragraph, align=None): Python Software Foundation. (n.d.). Python Documentation. https://docs.python.org/3/
+[630] (style=List Paragraph, align=None): FastAPI. (n.d.). FastAPI Documentation. https://fastapi.tiangolo.com/
+[631] (style=List Paragraph, align=None): Next.js. (n.d.). Next.js Documentation. https://nextjs.org/docs
+[632] (style=List Paragraph, align=None): Scikit-learn Developers. (n.d.). LinearSVC. Scikit-learn Documentation. https://scikit-learn.org/stable/modules/generated/sklearn.svm.LinearSVC.html
+[633] (style=List Paragraph, align=None): Scikit-learn Developers. (n.d.). TfidfVectorizer. Scikit-learn Documentation. https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html
+[634] (style=List Paragraph, align=None): Scikit-learn Developers. (n.d.). Probability calibration. Scikit-learn Documentation. https://scikit-learn.org/stable/modules/calibration.html
+[635] (style=List Paragraph, align=None): SQLAlchemy. (n.d.). SQLAlchemy Documentation. https://docs.sqlalchemy.org/
+[636] (style=List Paragraph, align=None): PyTorch Contributors. (n.d.). PyTorch Documentation. https://pytorch.org/docs/stable/index.html
+[637] (style=List Paragraph, align=None): OWASP Foundation. (n.d.). OWASP Application Security Verification Standard. https://owasp.org/www-project-application-security-verification-standard/
+[638] (style=List Paragraph, align=None): Unicode Consortium. (n.d.). The Unicode Standard. https://www.unicode.org/standard/standard.html
+[640] (style=Heading 1, align=None): ANNEXURE 1
+[641] (style=Normal, align=None): POs & PSOs Mapping (Put a tick mark in the mapped PO’s & PSO’s):
+[642] (style=Normal, align=RIGHT (2)): Signature of the Supervisor
+(Name of the Supervisor)
+[644] (style=Heading 1, align=None): ANNEXURE 2
+VENUE AND EXPENDITURE STATEMENT FOR THE PROJECT WORK
+[645] (style=Normal, align=CENTER (1)): Details of the Component and Expenditure
+[646] (style=Normal, align=None): (*Include any other charges which includes fabrication cost and others)
+
+--- TABLE 0 ---
+Row 0: ['CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE']
+Row 1: ['MACHINE LEARNING\nNov/Dec 2026', 'MACHINE LEARNING\nNov/Dec 2026', 'MACHINE LEARNING – PROJECT REPORT SUBMITTED IN PARTIAL FULFILLMENT OF REQUIREMENTS FOR THE AWARD OF THE DEGREE OF BACHELOR OF TECHNOLOGY\nIN ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\nOF THE ANNA UNIVERSITY', 'MACHINE LEARNING – PROJECT REPORT SUBMITTED IN PARTIAL FULFILLMENT OF REQUIREMENTS FOR THE AWARD OF THE DEGREE OF BACHELOR OF TECHNOLOGY\nIN ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\nOF THE ANNA UNIVERSITY']
+Row 2: ['', '', '', '']
+Row 3: ['PROJECT WORK', 'PROJECT WORK', 'Submitted by\n                                           GNANAPPRAKASH A – 24AD057', 'Submitted by\n                                           GNANAPPRAKASH A – 24AD057']
+Row 4: ['BATCH 2024 – 2028', 'BATCH 2024 – 2028', 'BATCH 2024 – 2028', 'BATCH 2024 – 2028']
+Row 5: ['Under the Guidance of N.POORANAM ,M.E.,(Ph.D) ASSISTANT PROFESSOR\nARTIFICIAL INTELLIGENCE AND DATA SCIENCE', 'Under the Guidance of N.POORANAM ,M.E.,(Ph.D) ASSISTANT PROFESSOR\nARTIFICIAL INTELLIGENCE AND DATA SCIENCE', 'Under the Guidance of N.POORANAM ,M.E.,(Ph.D) ASSISTANT PROFESSOR\nARTIFICIAL INTELLIGENCE AND DATA SCIENCE', 'Under the Guidance of N.POORANAM ,M.E.,(Ph.D) ASSISTANT PROFESSOR\nARTIFICIAL INTELLIGENCE AND DATA SCIENCE']
+Row 6: ['', 'Sri Eshwar College of Engineering\n(An Autonomous Institution)\nKinathukadavu (Tk), Coimbatore - 641 202, Tamil Nadu Approved by AICTE, New Delhi and Affiliated to Anna University, Chennai', 'Sri Eshwar College of Engineering\n(An Autonomous Institution)\nKinathukadavu (Tk), Coimbatore - 641 202, Tamil Nadu Approved by AICTE, New Delhi and Affiliated to Anna University, Chennai', '']
+
+--- TABLE 1 ---
+Row 0: ['CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE']
+Row 1: ['MACHINE LEARNING PROJECT\nNov/Dec 2026', 'MACHINE LEARNING PROJECT\nNov/Dec 2026', 'MACHINE LEARNING – PROJECT REPORT SUBMITTED IN PARTIAL FULFILLMENT OF REQUIREMENTS FOR THE AWARD OF THE DEGREE OF BACHELOR OF TECHNOLOGY\nIN ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\nOF THE ANNA UNIVERSITY', 'MACHINE LEARNING – PROJECT REPORT SUBMITTED IN PARTIAL FULFILLMENT OF REQUIREMENTS FOR THE AWARD OF THE DEGREE OF BACHELOR OF TECHNOLOGY\nIN ARTIFICIAL INTELLIGENCE AND DATA SCIENCE\nOF THE ANNA UNIVERSITY']
+Row 2: ['', '', '', '']
+Row 3: ['PROJECT WORK', 'PROJECT WORK', 'Submitted by\n                                          GNANAPPRAKASH A – 24AD057', 'Submitted by\n                                          GNANAPPRAKASH A – 24AD057']
+Row 4: ['BATCH 2024 – 2028', 'BATCH 2024 – 2028', 'BATCH 2024 – 2028', 'BATCH 2024 – 2028']
+Row 5: ['Under the Guidance of N.Pooranam ,M.E.,(Ph.D) Assistant Professor/AI&DS', 'Under the Guidance of N.Pooranam ,M.E.,(Ph.D) Assistant Professor/AI&DS', 'Under the Guidance of N.Pooranam ,M.E.,(Ph.D) Assistant Professor/AI&DS', 'Under the Guidance of N.Pooranam ,M.E.,(Ph.D) Assistant Professor/AI&DS']
+Row 6: ['', 'Sri Eshwar College of Engineering\n(An Autonomous Institution)\nKinathukadavu (Tk), Coimbatore - 641 202, Tamil Nadu Approved by AICTE, New Delhi and Affiliated to Anna University, Chennai', 'Sri Eshwar College of Engineering\n(An Autonomous Institution)\nKinathukadavu (Tk), Coimbatore - 641 202, Tamil Nadu Approved by AICTE, New Delhi and Affiliated to Anna University, Chennai', '']
+
+--- TABLE 2 ---
+Row 0: ['GNANAPPRAKASH A', '722824243057']
+
+--- TABLE 3 ---
+Row 0: ['', '']
+Row 1: ['SIGNATURE', 'SIGNATURE']
+Row 2: ['Dr.G.Sathish Kumar M.E.,PhD.,\nHEAD OF THE DEPARTMENT\nArtificial Intelligence and Data Science, Sri Eshwar College of Engineering, Coimbatore – 641 202.', 'N.Pooranam,M.E.,(Ph.D)\nSUPERVISOR\nAssistant Professor,\nArtificial Intelligence and Data Science, Sri Eshwar College of Engineering,\nCoimbatore – 641 202.']
+
+--- TABLE 4 ---
+Row 0: ['Submitted for the Autonomous Semester End Project on Machine Learning Viva-Voce held on ………………….', 'Submitted for the Autonomous Semester End Project on Machine Learning Viva-Voce held on ………………….']
+Row 1: ['INTERNAL EXAMINER', 'EXTERNAL EXAMINER']
+
+--- TABLE 5 ---
+Row 0: ['CHAPTER NO.', 'TITLE', 'PAGE NO.']
+Row 1: ['', 'ACKNOWLEDGEMENT', 'vi']
+Row 2: ['', 'ABSTRACT', 'vii']
+Row 3: ['', 'LIST OF FIGURES', 'xi']
+Row 4: ['', 'LIST OF ABBREVIATIONS', 'xii']
+Row 5: ['1.', 'INTRODUCTION', '1']
+Row 6: ['', '1.1\tGENERAL', '1']
+Row 7: ['', '1.2\tPROJECT OVERVIEW', '2']
+Row 8: ['', '1.3\tOBJECTIVES OF THE PROJECT', '3']
+Row 9: ['', '1.4\tSCOPE OF THE PROJECT', '3']
+Row 10: ['', '1.5\tDATASET USED', '4']
+Row 11: ['', '1.6\tAPPLICATIONS', '5']
+Row 12: ['', '1.7\tORGANIZATION OF THE REPORT', '5']
+Row 13: ['2.', 'LITERATURE REVIEW', '7']
+Row 14: ['3.', 'PROBLEM DEFINITION', '9']
+Row 15: ['', '3.1\tEXISTING SYSTEM', '9']
+Row 16: ['', '3.2\tDISADVANTAGES OF EXISTING SYSTEM', '9']
+Row 17: ['', '3.3\tPROPOSED SYSTEM', '10']
+Row 18: ['', '3.4\tADVANTAGES OF PROPOSED SYSTEM', '11']
+Row 19: ['4.', 'SYSTEM STUDY', '12']
+Row 20: ['', '4.1\tFEASIBILITY STUDY', '12']
+Row 21: ['', '4.1.1\tEconomical Feasibility', '12']
+Row 22: ['', '4.1.2\tTechnical Feasibility', '12']
+Row 23: ['', '4.1.3\tSocial Feasibility', '13']
+Row 24: ['5.', 'SYSTEM REQUIREMENTS SPECIFICATION', '14']
+Row 25: ['', '5.1\tSOFTWARE REQUIREMENTS', '14']
+Row 26: ['', '5.2\tSOFTWARE DESCRIPTION', '14']
+Row 27: ['6.', 'SYSTEM DESIGN', '16']
+Row 28: ['', '6.1\tSYSTEM ARCHITECTURE', '16']
+Row 29: ['', '6.1.1\tDescription of the System Architecture', '17']
+Row 30: ['', '6.2\tDATA FLOW DIAGRAM', '19']
+Row 31: ['', '6.2.1\tDescription of the Data Flow Diagram', '22']
+Row 32: ['7.', 'SYSTEM IMPLEMENTATION', '24']
+Row 33: ['', '7.1\tMODULES', '24']
+Row 34: ['', '7.2\tMODULE DESCRIPTION', '24']
+Row 35: ['', '7.2.1\tData Ingestion & Normalization', '24']
+Row 36: ['', '7.2.2\tTF-IDF Feature Engineering', '25']
+Row 37: ['', '7.2.3\tUnsupervised K-Means Cluster Modeling', '25']
+Row 38: ['', '7.2.4\tModel Evaluation and Validation', '25']
+Row 39: ['', '7.2.5\tTopic Term Extraction and Visualization', '26']
+Row 40: ['', '7.2.6\tAlgorithm', '26']
+Row 41: ['8.', 'SYSTEM TESTING AND MAINTENANCE', '28']
+Row 42: ['', '8.1\tUNIT TESTING', '28']
+Row 43: ['', '8.2\tINTEGRATION TESTING', '28']
+Row 44: ['', '8.3\tFUNCTIONAL TESTING', '28']
+Row 45: ['', '8.4\tSYSTEM TESTING', '29']
+Row 46: ['', '8.5\tWHITE BOX TESTING', '29']
+Row 47: ['', '8.6\tBLACK BOX TESTING', '29']
+Row 48: ['9.', 'FUTURE ENHANCEMENT AND CONCLUSION', '30']
+Row 49: ['', '9.1\tFUTURE ENHANCEMENT', '30']
+Row 50: ['', '9.2\tCONCLUSION', '30']
+Row 51: ['', 'APPENDICES', '']
+Row 52: ['', 'APPENDIX 1  SOURCE CODE', '32']
+Row 53: ['', 'APPENDIX 2  SCREENSHOTS', '42']
+Row 54: ['', 'REFERENCES', '44']
+Row 55: ['', 'ANNEXURE 1  PROJECT DETAILS AND PO & PSO MAPPING', '46']
+Row 56: ['', 'ANNEXURE 2  VENUE AND EXPENDITURE STATEMENT', '47']
+
+--- TABLE 6 ---
+Row 0: ['FIGURE NO.', 'TITLE', 'PAGE NO.']
+Row 1: ['6.1', 'System Architecture', '17']
+Row 2: ['6.2', 'Data Flow Diagram', '21']
+Row 3: ['A2.1', 'Main Menu and Execution Interface', '42']
+Row 4: ['A2.2', 'Model Evaluation and Performance Metrics Page', '42']
+
+--- TABLE 7 ---
+Row 0: ['AI', 'Artificial Intelligence']
+Row 1: ['ML', 'Machine Learning']
+Row 2: ['NLP', 'Natural Language Processing']
+Row 3: ['TF-IDF', 'Term Frequency – Inverse Document Frequency']
+Row 4: ['API', 'Application Programming Interface']
+Row 5: ['JWT', 'JSON Web Token']
+Row 6: ['RBAC', 'Role Based Access Control']
+Row 7: ['GUI', 'Graphical User Interface']
+Row 8: ['ASR', 'Automatic Speech Recognition']
+Row 9: ['PII', '']
+Row 10: ['REST', '']
+Row 11: ['HTTP', 'Hypertext Transfer Protocol']
+Row 12: ['XAI', '']
+Row 13: ['IDE', 'Integrated Development Environment']
+
+--- TABLE 8 ---
+Row 0: ['PROJECT TITLE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE', 'CIVICROUTE AI : A MULTILINGUAL GRIEVANCE REDRESSAL & INTELLIGENT ROUTING ENGINE']
+Row 1: ['PROGRAM', 'B.Tech. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE', 'B.Tech. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE']
+Row 2: ['PROJECT BATCH NUMBER', '2', '2']
+Row 3: ['BATCH MEMBER', '722824243057', 'GNANAPPRAKASH A']
+Row 4: ['NAME OF THE SUPERVISOR', 'N. Pooranam', 'N. Pooranam']
+Row 5: ['NAME OF THE SDG GOALS MAPPED', '', '']
+Row 6: ['MENTION THE SDG GOALS NUMBER', '', '']
+Row 7: ['NAME OF THE TRL LEVEL', '', '']
+Row 8: ['MENTION THE TRL LEVEL', '', '']
+
+--- TABLE 9 ---
+Row 0: ['Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Outcomes', 'Program Specific Outcomes', 'Program Specific Outcomes']
+Row 1: ['PO1', 'PO2', 'PO3', 'PO4', 'PO5', 'PO6', 'PO7', 'PO8', 'PO9', 'PO10', 'PO11', 'PSO1', 'PSO2']
+Row 2: ['✔', '✔', '✔', '✔', '✔', '', '✔', '', '✔', '', '✔', '✔', '✔']
+
+--- TABLE 10 ---
+Row 0: ['Laboratory details where the project is carried out', 'AI Lab, AI&DS']
+Row 1: ['Software / Hardware details', '']
+
+--- TABLE 11 ---
+Row 0: ['S. No', 'Name of the Component', 'Qty', 'Price / Unit in (Rs.)', 'Amount (Rs.)']
+Row 1: ['', '', '', '', '']
+Row 2: ['', '', '', '', '']
+Row 3: ['', '', '', '', '']
+Row 4: ['', '', '', '', '']
+Row 5: ['', '', '', '', '']
+Row 6: ['', '', '', '', '']
+Row 7: ['', '', '', '', '']
+Row 8: ['', '', '', '', '']
+Row 9: ['', '', '', '', '']
+
+--- TABLE 12 ---
+Row 0: ['Signature of the student\n(Names of the Student)', 'Signature of the Supervisor\n(Name of the Supervisor)']

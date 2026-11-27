@@ -1,0 +1,270 @@
+{
+  "dataset_size": 10000,
+  "train_size": 8000,
+  "test_size": 2000,
+  "num_features": 14,
+  "feature_names": [
+    "population_density",
+    "hospital_distance",
+    "travel_time",
+    "road_accessibility",
+    "road_condition",
+    "elevation",
+    "slope",
+    "hospital_capacity",
+    "bed_availability",
+    "ambulance_availability",
+    "emergency_service_score",
+    "historical_incidents",
+    "weather_severity",
+    "healthcare_density"
+  ],
+  "best_model": "Stacking Meta-Ensemble (SOTA)",
+  "ensemble_architecture": {
+    "level_0_learners": [
+      "XGBoost",
+      "Random Forest",
+      "HistGradientBoosting",
+      "Calibrated Logistic Regression"
+    ],
+    "level_1_meta_learner": "L2-Regularized Meta-Estimator",
+    "cv_strategy": "5-Fold Stratified Out-of-Fold"
+  },
+  "model_comparison": {
+    "Logistic Regression": {
+      "model_type": "Single Learner",
+      "accuracy": 0.8915,
+      "precision": 0.8917,
+      "recall": 0.8915,
+      "f1_score": 0.8915,
+      "roc_auc": 0.985,
+      "log_loss": 0.2319,
+      "confusion_matrix": [
+        [
+          445,
+          64,
+          0,
+          0
+        ],
+        [
+          73,
+          763,
+          19,
+          0
+        ],
+        [
+          0,
+          16,
+          401,
+          20
+        ],
+        [
+          0,
+          0,
+          25,
+          174
+        ]
+      ]
+    },
+    "Random Forest": {
+      "model_type": "Single Learner",
+      "accuracy": 0.8815,
+      "precision": 0.8816,
+      "recall": 0.8815,
+      "f1_score": 0.8814,
+      "roc_auc": 0.9811,
+      "log_loss": 0.2727,
+      "confusion_matrix": [
+        [
+          433,
+          76,
+          0,
+          0
+        ],
+        [
+          73,
+          762,
+          20,
+          0
+        ],
+        [
+          0,
+          22,
+          399,
+          16
+        ],
+        [
+          0,
+          0,
+          30,
+          169
+        ]
+      ]
+    },
+    "XGBoost Classifier": {
+      "model_type": "Single Learner",
+      "accuracy": 0.8885,
+      "precision": 0.8888,
+      "recall": 0.8885,
+      "f1_score": 0.8886,
+      "roc_auc": 0.9831,
+      "log_loss": 0.2495,
+      "confusion_matrix": [
+        [
+          447,
+          62,
+          0,
+          0
+        ],
+        [
+          75,
+          757,
+          23,
+          0
+        ],
+        [
+          0,
+          20,
+          393,
+          24
+        ],
+        [
+          0,
+          0,
+          19,
+          180
+        ]
+      ]
+    },
+    "Hist Gradient Boosting": {
+      "model_type": "Single Learner",
+      "accuracy": 0.882,
+      "precision": 0.8821,
+      "recall": 0.882,
+      "f1_score": 0.8821,
+      "roc_auc": 0.9823,
+      "log_loss": 0.2636,
+      "confusion_matrix": [
+        [
+          442,
+          67,
+          0,
+          0
+        ],
+        [
+          73,
+          760,
+          22,
+          0
+        ],
+        [
+          0,
+          21,
+          389,
+          27
+        ],
+        [
+          0,
+          0,
+          26,
+          173
+        ]
+      ]
+    },
+    "Stacking Meta-Ensemble (SOTA)": {
+      "model_type": "SuperLearner Ensemble",
+      "accuracy": 0.8945,
+      "precision": 0.8947,
+      "recall": 0.8945,
+      "f1_score": 0.8945,
+      "roc_auc": 0.9832,
+      "log_loss": 0.2671,
+      "confusion_matrix": [
+        [
+          448,
+          61,
+          0,
+          0
+        ],
+        [
+          68,
+          766,
+          21,
+          0
+        ],
+        [
+          0,
+          18,
+          400,
+          19
+        ],
+        [
+          0,
+          0,
+          24,
+          175
+        ]
+      ]
+    }
+  },
+  "feature_importances": [
+    {
+      "feature": "travel_time",
+      "importance": 0.4593
+    },
+    {
+      "feature": "emergency_service_score",
+      "importance": 0.1271
+    },
+    {
+      "feature": "hospital_distance",
+      "importance": 0.06
+    },
+    {
+      "feature": "road_accessibility",
+      "importance": 0.0586
+    },
+    {
+      "feature": "hospital_capacity",
+      "importance": 0.0468
+    },
+    {
+      "feature": "healthcare_density",
+      "importance": 0.0419
+    },
+    {
+      "feature": "slope",
+      "importance": 0.0368
+    },
+    {
+      "feature": "historical_incidents",
+      "importance": 0.0339
+    },
+    {
+      "feature": "population_density",
+      "importance": 0.0334
+    },
+    {
+      "feature": "elevation",
+      "importance": 0.0262
+    },
+    {
+      "feature": "ambulance_availability",
+      "importance": 0.0258
+    },
+    {
+      "feature": "bed_availability",
+      "importance": 0.0231
+    },
+    {
+      "feature": "road_condition",
+      "importance": 0.0149
+    },
+    {
+      "feature": "weather_severity",
+      "importance": 0.0121
+    }
+  ],
+  "top_factor": "travel_time",
+  "summary_explanation": "Travel Time exhibits the highest predictive influence (45.9%) in classifying emergency risk severity."
+}

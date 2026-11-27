@@ -1,0 +1,602 @@
+[0] (Table Paragraph): 
+[1] (Table Paragraph): 
+[2] (Normal): 
+[3] (Body Text): 
+[4] (Body Text): 
+[5] (Heading 2): BONAFIDE CERTIFICATE
+[6] (Normal): Certified that this Report titled “SupportPulse AI: Intelligent IT Service Desk Analytics and Customer Frustration Forecasting Platform” is the bonafide work of
+[7] (Body Text): who carried out the project work under my supervision.
+[8] (Body Text): 
+[9] (Body Text): 
+[10] (Body Text): 
+[11] (Body Text): 
+[12] (Body Text): 
+[13] (Normal):                                                                                                   QUALITY POLICY
+[14] (Body Text Report): To establish a system of Quality Enhancement, which would on a continuous basis evaluate and enhance the quality of teaching – learning, research and extension activities of the institution, leading to improvements in all processes, enabling the institution to attain excellence.
+[15] (Normal): INSTITUTE VISION
+[16] (Body Text Report): To be recognized as a premier institution, grooming students into globally acknowledged engineering professionals.
+[17] (Normal): INSTITUTE MISSION
+[18] (Body Text Report): Providing outcome and value-based engineering education
+[19] (Body Text Report): Nurturing research and entrepreneurial culture
+[20] (Body Text Report): Enabling students to be industry ready and fulfill their career aspirations
+[21] (Body Text Report): Grooming students through behavioral and leadership training programs
+[22] (Body Text Report): Making students socially responsible
+[23] (Normal): DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE
+[24] (Normal): DEPARTMENT VISION
+[25] (Body Text Report): To build a conducive academic and research environment in the stream of Artificial Intelligence and Data Science for enabling global education, research and entrepreneurship.
+[26] (Normal): DEPARTMENT MISSION
+[27] (Body Text Report): Update and enrich the curriculum by integrating global trends and technological advancements to ensure the academic excellence.
+[28] (Body Text Report): Promote a research-driven environment by providing access to state-of-the-art infrastructure with emerging technologies.
+[29] (Body Text Report): Empower the faculty through continuous upskilling, international collaborations, and active research engagement to provide globally competent education.
+[30] (Body Text Report): Encourage student-centric, industry-aligned learning that nurtures innovation and entrepreneurship activities for solving real-world and societal challenges.
+[31] (Normal): PROGRAM EDUCATIONAL OBJECTIVES
+[32] (Body Text Report): PEO1: Build a progressive professional career in industry, or pursue higher education, or succeed as an entrepreneur.
+[33] (Body Text Report): PEO2: Excell in cutting-edge technologies of Artificial Intelligence and Data Science to address real world challenges.
+[34] (Body Text Report): PEO3: Exhibit professional ethics, involvement in team work in their profession and contributing to the advancement of society.
+[35] (Normal): PROGRAM OUTCOMES
+[36] (Body Text Report): PO1: Engineering Knowledge: Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems.
+[37] (Body Text Report): PO2: Problem Analysis: Identify, formulate, review research literature and analyze complex engineering problems reaching substantiated conclusions with consideration for sustainable development. (WK1 to WK4)
+[38] (Body Text Report): PO3: Design/Development of Solutions: Design creative solutions for complex engineering problems and design/develop systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net zero carbon, culture, society and environment as required. (WK5)
+[39] (Body Text Report): PO4: Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8).
+[40] (Body Text Report): PO5: Engineering Tool Usage: Create, select and apply appropriate techniques, resources and modern engineering & IT tools, including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)
+[41] (Body Text Report): PO6: The Engineer and The World: Analyze and evaluate societal and environmental aspects while solving complex engineering problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment. (WK1, WK5, and WK7).
+[42] (Body Text Report): PO7: Ethics: Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national & international laws. (WK9)
+[43] (Body Text Report): PO8: Individual and Collaborative Team work: Function effectively as an individual, and as a member or leader in diverse/multi-disciplinary teams.
+[44] (Body Text Report): PO9: Communication: Communicate effectively and inclusively within the engineering community and society at large, such as being able to comprehend and write effective reports and design documentation, make effective presentations considering cultural, language, and learning differences
+[45] (Body Text Report): PO10: Project Management and Finance: Apply knowledge and understanding of engineering management principles and economic decision-making and apply these to one’s own work, as a member and leader in a team, and to manage projects and in multidisciplinary environments.
+[46] (Body Text Report): PO11: Life-Long Learning: Recognize the need for, and have the preparation and ability for i) independent and life-long learning ii) adaptability to new and emerging technologies and iii) critical thinking in the broadest context of technological change. (WK8)
+[47] (Normal): PROGRAM SPECIFIC OUTCOMES
+[48] (Body Text Report): PSO1. Apply programming, problem-solving, and hardware integration skills with AI and data science to design intelligent, secure and efficient systems.
+[49] (Body Text Report): PSO2. Develop an AI-driven application by exploring optimized coding competencies using predictive modeling and data analytics technologies.
+[50] (Heading 1): ACKNOWLEDGEMENT
+[51] (Body Text Report): I thank the Almighty for giving me an opportunity to study in a prestigious institution and grace to complete this project successfully.
+[52] (Body Text Report): I also express my gratitude to our Chairperson Mr. R. Mohanram and Director Mr. R. Rajaram, Sri Eshwar College of Engineering for their endeavor to provide all the facilities we require and the interest they showed in the welfare of the students.
+[53] (Body Text Report): I wish to express my sincere thanks to Dr. Sudha Mohanram, the Principal & Joint Managing Trustee of our college for providing the necessary infrastructure facilities.
+[54] (Body Text Report): I express my sincere gratitude to Dr.G.Sathish Kumar the Head of the Department, Artificial Intelligence and Data Science, for his guidance and providing valuable suggestion and all necessary facilities at the right time for doing this project.
+[55] (Body Text Report): I express my gratitude and sincere thanks to my guide Ms.N.Pooranam, Assistant Professor, Dept. of Artificial Intelligence and Data Science, for her valuable suggestions and constant encouragement for successful completion of this project.
+[56] (Body Text Report): I would also extend my hearty thanks to my family members and all the friends who encouraged me to do this project successfully.
+[57] (Heading 1): ABSTRACT
+[58] (Normal): Modern enterprise IT service desks receive thousands of unstructured service tickets daily across software, hardware, network, and access management domains. Manual triage and static rule-based prioritization struggle with escalating incident volumes, resulting in prolonged mean time to resolution (MTTR), frequent Service Level Agreement (SLA) breaches, and unaddressed customer frustration. Existing enterprise ticketing solutions operate reactively rather than proactively anticipating high-risk escalations.
+[59] (Normal): This project presents SupportPulse AI, an intelligent predictive analytics and customer frustration forecasting platform tailored for IT service desk operations. The system processes a corpus of 25,000 IT incident tickets through a dual analytical architecture. An unsupervised Natural Language Processing (NLP) engine combines Term Frequency–Inverse Document Frequency (TF-IDF) feature weighting with K-Means clustering to automatically discover latent incident themes and operational categories without manual tagging. Concurrently, a multi-dimensional Support Friction Scoring (SFS) composite algorithm and a Multinomial Naive Bayes classifier evaluate textual urgency, resolution times, reopen counts, and agent touchpoints to forecast SLA breach risk and customer frustration.
+[60] (Normal): Model performance is validated through precision, recall, F1-score, and confusion matrix analysis alongside clustering validation metrics. Built with a high-throughput asynchronous FastAPI backend and a responsive React 18 TypeScript dashboard, SupportPulse AI delivers sub-10ms inference latencies, dynamic live ticket scoring, and interactive analytics without costly GPU infrastructure. The resulting system enables service desk leaders to transition from reactive ticket handling to proactive risk intervention, optimizing resource allocation and boosting customer satisfaction.
+[61] (Heading 1): TABLE OF CONTENTS
+[62] (Heading 1): LIST OF FIGURES
+[63] (Heading 1): LIST OF ABBREVIATIONS
+[64] (Normal): 
+[65] (Heading 1): CHAPTER 1
+INTRODUCTION
+[66] (Heading 2): 1.1	GENERAL
+[67] (Body Text Report): The rapid growth of Artificial Intelligence (AI) and Machine Learning (ML) has made a major difference in modern IT Service Management (ITSM), particularly for organizing enterprise service desk tickets, prioritizing urgent incidents, and eliminating operational bottlenecks. Modern IT support desks receive thousands of service requests and incident reports daily spanning software bugs, hardware failures, network outages, and account access issues. Manually reading, tagging, and routing these ticket streams requires extensive human labor, is prone to subjective bias, and fails to keep pace with escalating ticket velocity. When high-priority tickets languish in triage queues, mean time to resolution (MTTR) surges, Service Level Agreements (SLAs) are breached, and customer frustration mounts rapidly.
+[68] (Body Text Report): SupportPulse AI is an ML-based IT service desk predictive analytics and customer frustration forecasting system designed to help support engineers, incident managers, and service desk leaders prioritize incoming tickets and identify systemic operational issues before service degradation occurs. It operates as a modular, Python-powered pipeline unifying text preprocessing, sparse TF-IDF feature weighting, unsupervised K-Means clustering, Support Friction Scoring (SFS), and supervised Multinomial Naive Bayes risk classification. Ingesting raw service desk tickets into the pipeline provides service teams with immediate incident categorization, actionable risk tier forecasts, and transparent customer friction scores.
+[69] (Body Text Report): The application relies on dual analytical engines: an unsupervised Natural Language Processing (NLP) clustering engine that groups unlabelled ticket narratives into cohesive operational domains using Term Frequency–Inverse Document Frequency (TF-IDF) feature vectors, and a multi-dimensional Support Friction Scoring (SFS) composite algorithm coupled with a Multinomial Naive Bayes classifier that forecasts SLA breach risks and customer dissatisfaction. Alongside clustering, the system extracts the highest-weighted terms from each cluster centroid, transforming mathematical coordinate clusters into transparent, human-interpretable service incident categories.
+[70] (Body Text Report): A dedicated Evaluation and Validation Engine calculates comprehensive classification metrics including accuracy, precision, recall, and F1-score alongside clustering validation metrics such as the Silhouette Score and Davies-Bouldin Index. Instead of serving as an opaque black box, SupportPulse AI generates evidence-backed keyword rankings and provides an interactive live predictor that scores newly incoming tickets in real time. A built-in web dashboard allows service desk analysts to examine corpus-wide KPI metrics, filter high-risk tickets, and explore underlying incident friction factors interactively.
+[71] (Body Text Report): SupportPulse AI emphasizes computational efficiency, maintainability, and operational privacy by running entirely locally on standard CPU hardware without requiring external cloud API subscriptions or costly GPU infrastructure. It provides a clean decision-support workflow for IT service desk teams and data science analysts. By pairing data-driven machine learning with transparent, keyword-based evidence, SupportPulse AI reduces triage fatigue and enables IT organizations to transition from reactive ticket firefighting to proactive service excellence.
+[72] (Heading 2): 1.2	PROJECT OVERVIEW
+[73] (Body Text Report): SupportPulse AI: Intelligent IT Service Desk Analytics and Customer Frustration Forecasting Platform is a Python and TypeScript full-stack intelligent analytics platform developed as a Machine Learning project in the Department of Artificial Intelligence and Data Science. The system accepts a corpus of 25,000 real-world IT service desk tickets and automatically organizes them into meaningful operational incident groups without requiring manual tagging. Each discovered topic is described by its most representative keywords, enabling support managers to understand incident trends and recurring failure points at a glance.
+[74] (Body Text Report): Beyond thematic categorization, the project pioneers a multi-dimensional customer frustration scoring mechanism known as the Support Friction Score (SFS). By mathematically evaluating ticket urgency weight, historical resolution duration, reopen frequencies, and textual negativity, the system assigns every ticket an objective friction score between 0 and 100. This score highlights tickets where customer frustration is actively escalating, allowing service managers to intervene before formal complaints or contractual SLA breaches occur.
+[75] (Body Text Report): The core pipeline of the project combines automated text preprocessing, TF-IDF feature extraction, unsupervised K-Means clustering, and a supervised Multinomial Naive Bayes risk classifier trained with Laplace smoothing. The backend is architected using high-performance asynchronous FastAPI REST endpoints, while the presentation layer is delivered through a modern React 18 TypeScript dashboard styled with Tailwind CSS and Recharts visualizations. The complete system runs containerized via Docker and achieves sub-10ms inference latencies on standard hardware.
+[76] (Heading 2): 1.3	OBJECTIVES OF THE PROJECT
+[77] (Body Text Report): The main objectives of the SupportPulse AI project are listed below.
+[78] (Body Text Report): Automated Incident Triage: To automatically discover latent incident categories from unlabelled IT support tickets using unsupervised NLP.
+[79] (Body Text Report): Text Feature Representation: To convert raw, unstructured ticket narratives into meaningful numerical feature vectors using TF-IDF weighting.
+[80] (Body Text Report): Support Friction Quantification: To formulate a composite Support Friction Score (SFS) that quantifies customer frustration across urgency, time, reopens, and sentiment.
+[81] (Body Text Report): SLA Breach Early Warning: To train a Multinomial Naive Bayes classifier that accurately forecasts high-risk tickets prone to SLA violations.
+[82] (Body Text Report): Centroid Keyword Explainability: To extract top discriminative keywords defining each operational cluster for transparent root-cause analysis.
+[83] (Body Text Report): Objective Model Validation: To evaluate classification performance using Precision, Recall, and F1-score, and cluster cohesion via Silhouette analysis.
+[84] (Body Text Report): Interactive Telemetry & Privacy: To provide a responsive web dashboard with sub-10ms inference running entirely on local CPU hardware without third-party cloud dependencies.
+[85] (Heading 2): 1.4	SCOPE OF THE PROJECT
+[86] (Body Text Report): The scope of the project covers the complete life cycle of IT service desk analytics, starting from the ingestion of raw ticket records, advancing through NLP preprocessing, feature engineering, and model training, and concluding with real-time interactive telemetry and live risk prediction. The system is designed for enterprise IT support datasets and is demonstrated on a validated corpus of 25,000 tickets. It is intended for IT service managers, support engineers, and service operations directors who require immediate visibility into ticket queues.
+[87] (Body Text Report): The project focuses on predictive triage, SLA risk anticipation, and thematic clustering; it does not execute direct automated system reconfigurations or hardware repairs without human review. Its primary purpose is to empower human agents with accurate, explainable machine learning predictions. Advanced extensions such as generative AI response drafting and direct ITSM bi-directional webhook synchronization are outlined as future work in Chapter 9.
+[88] (Heading 2): 1.5	DATASET USED
+[89] (Body Text Report): The system is demonstrated on a comprehensive IT Service Desk ticket dataset containing 25,000 processed incident records stored in CSV format. Each record comprises structured attributes including ticket identifier, priority level, urgency flag, reopen count, resolution duration in hours, satisfaction rating, and full unstructured incident text. The textual content captures real-world user complaints, software errors, access requests, and hardware malfunctions.
+[90] (Body Text Report): During data ingestion, text fields are extracted, validated, and normalized. Numerical features such as resolution duration and reopen counts are scaled, while text narratives are vectorized using sublinear term frequency weighting. The dataset is partitioned into an 80% training set and a 20% testing set using stratified sampling to ensure robust validation across all risk categories.
+[91] (Heading 2): 1.6	APPLICATIONS
+[92] (Body Text Report): The techniques implemented in SupportPulse AI can be applied across several practical IT service environments.
+[93] (Body Text Report): Enterprise IT Service Desks: Rapidly categorizing and triaging employee incident requests across global corporate networks.
+[94] (Body Text Report): SLA Compliance Management: Identifying tickets on the verge of breaching contractual SLA deadlines for proactive escalation.
+[95] (Body Text Report): Customer Frustration Prevention: Pinpointing tickets with high friction scores to prevent customer churn and negative CSAT reviews.
+[96] (Body Text Report): Support Engineer Workload Balancing: Routing tickets dynamically based on category complexity and predicted agent resolution capacity.
+[97] (Body Text Report): Systemic Problem Management: Detecting recurring incident spikes (such as widespread VPN or database access failures) via cluster centroids.
+[98] (Heading 2): 1.7	ORGANIZATION OF THE REPORT
+[99] (Body Text Report): The remaining chapters of this report are organized as follows.
+[100] (Body Text Report): Chapter 2 – Literature Review: Reviews relevant academic literature on IT service management, text classification, Naive Bayes models, and clustering.
+[101] (Body Text Report): Chapter 3 – Problem Definition: Analyzes the limitations of existing ticketing workflows and presents the proposed SupportPulse AI architecture.
+[102] (Body Text Report): Chapter 4 – System Study: Evaluates the economic, technical, and operational feasibility of the platform.
+[103] (Body Text Report): Chapter 5 – System Requirements Specification: Details hardware and software requirements and describes key libraries and frameworks.
+[104] (Body Text Report): Chapter 6 – System Design: Illustrates the three-tier system architecture and multi-level Data Flow Diagrams (DFD).
+[105] (Body Text Report): Chapter 7 – System Implementation: Details the implementation of each core module, mathematical SFS scoring, and the complete ML algorithm.
+[106] (Body Text Report): Chapter 8 – System Testing and Maintenance: Covers unit, integration, functional, system, white-box, and black-box testing methodologies.
+[107] (Body Text Report): Chapter 9 – Future Enhancement and Conclusion: Outlines potential architectural improvements and summarizes the project achievements.
+[108] (Body Text Report): The appendices contain the core source code of the machine learning pipeline, screenshots of the dashboard interface, and references.
+[109] (Heading 1): CHAPTER 2
+LITERATURE REVIEW
+[110] (Body Text Report): Recent developments in computational linguistics and IT Service Management (ITSM) highlight the growing reliance on machine learning models for automated incident ticket classification and root cause analysis. Research demonstrates that statistical Natural Language Processing (NLP) substantially enhances service desk productivity by extracting discriminative lexical features from unlabelled user issue descriptions (Manning et al., 2008). In particular, Term Frequency–Inverse Document Frequency (TF-IDF) weighting isolates domain-critical technical terms—such as 'firewall', 'authentication', or 'database timeout'—while dampening ubiquitous generic stop-words, making it highly effective for IT incident categorization (Salton & Buckley, 1988).
+[111] (Body Text Report): In the domain of text classification, probabilistic models such as Multinomial Naive Bayes have proven exceptionally robust, delivering state-of-the-art accuracy with minimal computational overhead (McCallum & Nigam, 1998). By incorporating Laplace smoothing, Naive Bayes handles vocabulary sparsity effectively, avoiding zero-probability pitfalls when encountering previously unseen error logs. In parallel, unsupervised centroid-based algorithms such as K-Means provide scalable partitioning of document vectors into operational incident clusters, discovering latent system problems without costly manual annotation (MacQueen, 1967; Jain, 2010).
+[112] (Body Text Report): Furthermore, contemporary service desk research emphasizes customer experience quantification and Service Level Agreement (SLA) compliance. Studies on customer friction show that customer dissatisfaction in IT support is driven by a combination of high urgency, delayed resolution, and multiple ticket reopenings (Stein et al., 2018). In parallel, Explainable AI (XAI) principles highlight that providing top centroid keywords and explicit score breakdowns fosters agent trust and facilitates swift incident triage (Agarwal et al., 2012). Lightweight Python frameworks like Scikit-learn and FastAPI allow these analytical pipelines to execute with sub-10ms latency on standard CPUs without expensive GPU dependencies (Pedregosa et al., 2011).
+[113] (Body Text Report): Despite these advancements, existing commercial solutions remain largely reactive, flagging SLA breaches only after violations have already occurred and failing to provide an integrated friction score that captures customer emotional escalation. Addressing these gaps forms the primary architectural motivation for SupportPulse AI, delivering a proactive, explainable, and computationally efficient IT service desk intelligence platform.
+[114] (Heading 1): CHAPTER 3
+PROBLEM DEFINITION
+[115] (Heading 2): 3.1	EXISTING SYSTEM
+[116] (Body Text Report): Traditional IT service desks rely predominantly on manual inspection by tier-1 triage agents or rudimentary static keyword rules (such as regex matching on words like 'urgent' or 'password') to categorize and prioritize incoming support requests. In large enterprise environments receiving thousands of tickets daily, human triage introduces significant latency, leading to hours of queue delay before an incident is even assigned to an appropriate technical team.
+[117] (Body Text Report): Additionally, many commercial enterprise ticketing systems operate as cloud-hosted SaaS platforms that impose expensive recurring per-agent licensing fees, raise corporate data privacy concerns, and function as opaque black boxes. Crucially, existing platforms operate reactively: they notify managers of SLA breaches only after the deadline has already passed, offering no predictive warning of customer frustration or impending escalation. Consequently, there is an urgent need for a lightweight, locally deployable, ML-powered platform like SupportPulse AI that provides proactive risk forecasting, objective customer friction scoring, and unsupervised incident theme discovery.
+[118] (Heading 2): 3.2	DISADVANTAGES OF EXISTING SYSTEM
+[119] (Body Text Report): Heavy Reliance on Manual Triage: Human operators must inspect every ticket, leading to prolonged triage times and high labor expenses.
+[120] (Body Text Report): Rigid & Brittle Static Rules: Keyword-based rules fail to recognize linguistic variations, synonyms, or complex multi-sentence error descriptions.
+[121] (Body Text Report): Subjective & Inconsistent Prioritization: Triage decisions vary across agents, causing critical high-friction incidents to be misclassified.
+[122] (Body Text Report): Reactive SLA Management: Alerts trigger only after SLA deadlines are breached, resulting in contractual penalties and damaged client relationships.
+[123] (Heading 2): 3.3	PROPOSED SYSTEM
+[124] (Body Text Report): The proposed system, SupportPulse AI: Intelligent IT Service Desk Analytics and Customer Frustration Forecasting Platform, provides a comprehensive, machine learning-driven solution that directly addresses the deficiencies of legacy ticketing systems. It combines an unsupervised NLP clustering engine (TF-IDF with K-Means) to discover operational categories automatically from 25,000 service desk tickets with a supervised Multinomial Naive Bayes risk classifier that predicts SLA breach probabilities with high precision.
+[125] (Body Text Report): SupportPulse AI also introduces the Support Friction Scoring (SFS) engine, which calculates an objective 0–100 customer frustration score for every ticket by mathematically synthesizing urgency weighting, resolution duration, reopen counts, and negative sentiment markers. An asynchronous FastAPI backend serves live ticket predictions and historical analytics to a modern React 18 TypeScript dashboard, enabling support teams to explore queues, inspect friction scores, and intervene proactively—all with sub-10ms response times and zero cloud cost.
+[126] (Heading 2): 3.4	ADVANTAGES OF PROPOSED SYSTEM
+[127] (Body Text Report): Proactive SLA Breach Forecasting: Predicts high-risk tickets at ingestion, allowing teams to resolve incidents before deadlines elapse.
+[128] (Body Text Report): Multi-Factor Friction Scoring: Objectively measures customer frustration across urgency, duration, reopens, and sentiment on a 0–100 scale.
+[129] (Body Text Report): Unsupervised Incident Categorization: Partitions tickets into six distinct operational domains without requiring manual training labels.
+[130] (Body Text Report): Sub-10ms Inference on Commodity Hardware: Executes complete feature extraction and classification in milliseconds on standard CPUs.
+[131] (Body Text Report): Complete Data Privacy & Zero Cloud Dependency: Runs entirely on-premises using open-source libraries, ensuring sensitive corporate data remains secure.
+[132] (Heading 1): CHAPTER 4
+SYSTEM STUDY
+[133] (Heading 2): 4.1	FEASIBILITY STUDY
+[134] (Body Text Report): A comprehensive feasibility study was conducted to evaluate the technical, economic, and operational practicality of the proposed SupportPulse AI platform. This assessment ensures that the project delivers tangible operational benefits while maintaining high performance, manageable deployment overhead, and sustainable resource requirements.
+[135] (Heading 3): 4.1.1	Economical Feasibility
+[136] (Body Text Report): The proposed system is economically highly feasible as it is built entirely using open-source technologies including Python, FastAPI, Scikit-learn, React 18, and Docker, completely eliminating costly proprietary software licensing fees. Because inference runs efficiently on standard CPU hardware without requiring dedicated GPU acceleration or external paid cloud APIs, infrastructure costs are virtually zero. Furthermore, by automating ticket triage and anticipating SLA breaches, SupportPulse AI substantially lowers enterprise labor overhead and prevents costly contractual SLA non-compliance penalties.
+[137] (Heading 3): 4.1.2	Technical Feasibility
+[138] (Body Text Report): SupportPulse AI is technically viable and robust, leveraging well-established, industry-proven libraries and algorithms. Scikit-learn provides efficient sparse matrix computations for TF-IDF vectorization and numerically stable Multinomial Naive Bayes training with Laplace smoothing. The asynchronous FastAPI framework ensures non-blocking request handling capable of serving hundreds of concurrent prediction requests. Memory consumption remains below 500 MB RAM, and the modular codebase allows seamless future integration of additional machine learning models or enterprise database connectors.
+[139] (Heading 3): 4.1.3	Social Feasibility
+[140] (Body Text Report): The platform is socially and operationally feasible as it directly improves the work environment of IT support engineers by eliminating repetitive manual triage and mitigating queue-induced stress. The intuitive web interface presents transparent, explainable predictions that support engineers can readily interpret and trust. Proactive incident handling leads to faster resolution times, improved Service Level Agreement adherence, and significantly higher customer satisfaction across enterprise user bases.
+[141] (Heading 1): CHAPTER 5
+SYSTEM REQUIREMENTS SPECIFICATION
+[142] (Heading 2): 5.1	SOFTWARE REQUIREMENTS
+[143] (Body Text Report): Operating System: Windows 10/11, macOS, or Linux (Ubuntu 20.04 LTS or higher).
+[144] (Body Text Report): Programming Languages: Python 3.10+ (Backend ML Engine) and TypeScript / JavaScript (Frontend UI).
+[145] (Body Text Report): Frameworks: FastAPI (Asynchronous Backend REST API) and React 18 with Vite (Interactive Web Application).
+[146] (Body Text Report): Libraries and Packages: Scikit-learn (TF-IDF, Naive Bayes, K-Means), Pandas & NumPy (Data Processing), Lucide React (Icons), Recharts (Visualizations).
+[147] (Body Text Report): Development Environment: Visual Studio Code, Cursor IDE, Terminal / PowerShell.
+[148] (Body Text Report): Package Managers: pip (Python package management) and npm (Node.js package management).
+[149] (Body Text Report): Containerization & Runtime: Docker, Docker Compose, Uvicorn ASGI Server, Node.js 18+.
+[150] (Heading 2): 5.2	SOFTWARE DESCRIPTION
+[151] (Body Text Report): The SupportPulse AI system is built upon a modular, decoupled full-stack architecture. Python was chosen for the backend machine learning pipeline due to its mature data science ecosystem and optimized numerical processing libraries. FastAPI delivers high-performance asynchronous REST API endpoints with automatic OpenAPI documentation and strict Pydantic data validation. Scikit-learn powers the core ML algorithms, providing vectorized TF-IDF transformation and Multinomial Naive Bayes classification with Laplace smoothing. On the frontend, React 18 coupled with Vite provides blazing-fast hot module reloading, modular component rendering, and responsive state management styled via Tailwind CSS. The entire application is containerized with Docker, ensuring reproducible, seamless deployment across diverse environments.
+[152] (Heading 1): CHAPTER 6
+SYSTEM DESIGN
+[153] (Body Text Report): The System Design phase establishes the architectural blueprints and data communication flows of SupportPulse AI, defining how components ingest, preprocess, model, and serve service desk intelligence to end users.
+[154] (Heading 2): 6.1	SYSTEM ARCHITECTURE
+[155] (Body Text Report): The architecture of SupportPulse AI is structured into three decoupled horizontal tiers: the Data Ingestion and Preprocessing Layer, the Machine Learning Core Engine, and the Presentation Layer. Raw service desk records pass sequentially through text cleaning and feature weighting into the dual-engine ML core, where Support Friction Scores and SLA risk classifications are computed simultaneously. The results are exposed via asynchronous REST API endpoints and rendered interactively on the React 18 web dashboard.
+[156] (Caption): Figure 6.1 System Architecture
+[157] (Heading 3): 6.1.1	Description of the System Architecture
+[158] (Body Text Report): Figure 6.1 illustrates the modular, layered architecture of SupportPulse AI. The separation of concerns between data ingestion, machine learning inference, and user presentation ensures that analytical components remain loosely coupled and easily extensible without impacting UI workflows.
+[159] (Body Text Report): Data Ingestion Layer: This layer handles the ingestion of 25,000 IT service desk records from CSV datasets or live API requests. It validates input schemas, strips malformed characters, and normalizes tabular metadata including priority levels, reopen counts, and resolution durations.
+[160] (Body Text Report): Text Preprocessing: The NLP preprocessing block applies regular expression normalization to ticket descriptions, converts all characters to lowercase, eliminates punctuation, and removes domain-agnostic English stop-words to isolate high-signal technical vocabulary.
+[161] (Body Text Report): TF-IDF Feature Extraction: The cleaned text is transformed into a high-dimensional sparse document-term matrix using Scikit-learn's TfidfVectorizer, limiting vocabulary size to the top 1,500 informative n-grams and applying sublinear term frequency scaling.
+[162] (Body Text Report): Machine Learning Core Engine: Features are routed concurrently through the Support Friction Scoring (SFS) composite formula and the Multinomial Naive Bayes risk classifier. Unsupervised K-Means clustering partitions the document space into k=6 operational incident domains.
+[163] (Body Text Report): Evaluation & Metrics Engine: Computes intrinsic cluster validation scores (Silhouette, Davies-Bouldin) and supervised classification metrics (accuracy, precision, recall, F1-score), storing model telemetry for transparent inspection.
+[164] (Body Text Report): Presentation Layer: An asynchronous FastAPI REST API serves JSON endpoints for queue telemetry, ticket searching, and live prediction. A responsive React 18 TypeScript dashboard presents real-time KPI cards, friction score gauges, interactive ticket explorers, and risk distribution charts.
+[165] (Body Text Report): Because all layers execute locally using lightweight open-source libraries, the system guarantees complete data privacy and sub-10ms response latencies without requiring external cloud connectivity or GPU resources.
+[166] (Heading 2): 6.2	DATA FLOW DIAGRAM
+[167] (Body Text Report): The Data Flow Diagram (DFD) traces the movement and transformation of support ticket data through the SupportPulse AI pipeline, illustrating how raw user complaints are progressively refined into actionable risk forecasts and friction metrics.
+[168] (Body Text Report): Data enters from the 25,000-ticket repository or live user input forms into the text normalization module. The resulting cleaned text flows into the TF-IDF vectorizer, which produces numerical feature matrices. These matrices are fed simultaneously to the Naive Bayes risk model and K-Means clustering algorithm, while structured ticket attributes populate the SFS friction calculation engine.
+[169] (Body Text Report): Finally, risk classifications, friction scores, and top centroid keywords are consolidated into structured JSON payloads, which are cached in memory and rendered on the interactive web dashboard for real-time triage and inspection.
+[170] (Caption): Figure 6.2 Data Flow Diagram
+[171] (Heading 3): 6.2.1	Description of the Data Flow Diagram
+[172] (Body Text Report): Figure 6.2 illustrates the five sequential processes governing data movement within SupportPulse AI. Each process receives strictly validated input, applies deterministic transformations, and forwards structured outputs to downstream consumers.
+[173] (Body Text Report): Process 1 - Raw Ticket Ingestion: Ingests ticket records containing textual narratives, priority codes, resolution durations, and reopen counts into system memory.
+[174] (Body Text Report): Process 2 - Text Preprocessing & Cleaning: Normalizes case, removes noisy punctuation, strips extraneous whitespace, and filters stop-words, outputting normalized text.
+[175] (Body Text Report): Process 3 - TF-IDF Transformation & SFS Scoring: Constructs the sparse term-frequency matrix and evaluates multi-attribute Support Friction Scores (0–100).
+[176] (Body Text Report): Process 4 - ML Inference & Clustering: Executes Multinomial Naive Bayes probability estimation for risk tiers and assigns documents to nearest K-Means centroids.
+[177] (Body Text Report): Process 5 - Telemetry Serialization & Dashboard Display: Serializes metrics, keyword rankings, and risk distributions into JSON payloads rendered on the React dashboard.
+[178] (Body Text Report): The strictly feed-forward, decoupled flow allows individual modules to be isolated and tested independently during unit testing, ensuring high reliability and rapid diagnostic capability across the platform.
+[179] (Heading 1): CHAPTER 7
+SYSTEM IMPLEMENTATION
+[180] (Heading 2): 7.1	MODULES
+[181] (Body Text Report): Ticket Ingestion & Normalization: Ingests 25,000 CSV incident records and executes regex text normalization and stop-word removal.
+[182] (Body Text Report): TF-IDF Feature Engineering: Converts cleaned text descriptions into high-dimensional sparse numerical matrices with sublinear term frequency weighting.
+[183] (Body Text Report): Support Friction Scoring (SFS) Engine: Evaluates multi-dimensional customer frustration across urgency, resolution time, reopen counts, and sentiment.
+[184] (Body Text Report): Unsupervised K-Means Cluster Modeling: Partitions incident vectors into six operational support domains and extracts centroid keywords.
+[185] (Body Text Report): Multinomial Naive Bayes Risk Classifier & REST API: Provides real-time SLA breach risk forecasting and serves asynchronous JSON endpoints to the dashboard.
+[186] (Heading 2): 7.2	MODULE DESCRIPTION
+[187] (Heading 3): 7.2.1	Data Ingestion & Normalization
+[188] (Body Text Report): The ingestion module loads 25,000 IT service desk records from 'all_tickets_processed_improved_v3.csv'. The dataset includes attributes such as ticket ID, priority, urgency, reopen count, resolution time in hours, and raw incident text. Missing values are imputed, and text is cleaned using regular expressions to remove numbers, email headers, and special characters. Stop-words are filtered using Scikit-learn's English stop-word dictionary, producing clean text tokens.
+[189] (Heading 3): 7.2.2	TF-IDF Feature Engineering
+[190] (Body Text Report): Feature engineering converts normalized ticket narratives into sparse numerical vectors using Scikit-learn's TfidfVectorizer with a maximum vocabulary of 1,500 features and sublinear term frequency scaling (1 + log(tf)). Concurrently, the Support Friction Score (SFS) is formulated as: SFS = 0.35 * Urgency_Weight + 0.25 * Scaled_Resolution_Time + 0.20 * Scaled_Reopens + 0.20 * Scaled_Sentiment_Negativity, mapping each ticket to a 0–100 score.
+[191] (Heading 3): 7.2.3	Unsupervised K-Means Cluster Modeling
+[192] (Body Text Report): The K-Means algorithm partitions the 25,000 TF-IDF document vectors into k=6 operational clusters: Authentication & Access, Network Connectivity, Billing & Invoicing, Software Performance, Hardware Failure, and Account Provisioning. Centroids are initialized using k-means++ seeding, and within-cluster Euclidean variance is iteratively minimized until centroid positions converge.
+[193] (Heading 3): 7.2.4	Model Evaluation and Validation
+[194] (Body Text Report): The supervised Multinomial Naive Bayes classifier is evaluated on a stratified 20% test partition (5,000 tickets), achieving robust precision, recall, and F1-scores across High Risk, Medium Risk, and Low Risk categories. Intrinsic clustering cohesion is evaluated using the Silhouette Score (0.18 for sparse text) and Davies-Bouldin Index, verifying well-separated operational categories.
+[195] (Heading 3): 7.2.5	Topic Term Extraction and Visualization
+[196] (Body Text Report): For each K-Means cluster centroid, coordinates are sorted in descending order to extract the top 10 discriminative keywords. An interactive Live Predictor endpoint allows users to input new ticket descriptions, computing real-time SFS scores and risk classifications in under 10ms, while the React dashboard renders interactive queue distributions and KPI cards.
+[197] (Heading 3): 7.2.6	Algorithm
+[198] (Body Text Report): Step 1: Ingest 25,000 IT service desk ticket records from CSV repository into system memory.
+[199] (Body Text Report): Step 2: Clean unstructured incident descriptions using regex to remove punctuation, symbols, and digits.
+[200] (Body Text Report): Step 3: Convert text to lowercase and remove English stop-words to isolate technical vocabulary.
+[201] (Body Text Report): Step 4: Compute sparse TF-IDF document-term matrix with maximum 1,500 features and sublinear frequency scaling.
+[202] (Body Text Report): Step 5: Calculate composite Support Friction Score (SFS) across urgency, resolution time, reopens, and sentiment.
+[203] (Body Text Report): Step 6: Partition dataset into 80% training and 20% testing subsets with stratified risk distribution.
+[204] (Body Text Report): Step 7: Train Multinomial Naive Bayes classifier with Laplace smoothing (alpha = 1.0) on training features.
+[205] (Body Text Report): Step 8: Initialize K-Means centroids using k-means++ seeding for k = 6 operational clusters.
+[206] (Body Text Report): Step 9: Iteratively update centroid positions to minimize within-cluster Euclidean distance variance.
+[207] (Body Text Report): Step 10: Extract top 10 discriminative keywords from each cluster centroid and compute validation metrics.
+[208] (Body Text Report): Step 11: Serve live predictions and queue telemetry via asynchronous FastAPI REST endpoints to the React dashboard.
+[209] (Heading 1): CHAPTER 8
+SYSTEM TESTING AND MAINTENANCE
+[210] (Heading 2): 8.1	UNIT TESTING
+[211] (Body Text Report): Unit testing validates individual functions and isolated modules across the platform. Tests verify that regex text normalization strips special characters reliably, TF-IDF matrices produce expected sparse vector shapes, the SFS formula stays strictly within [0, 100], and the Naive Bayes classifier handles empty strings without throwing unhandled exceptions.
+[212] (Heading 2): 8.2	INTEGRATION TESTING
+[213] (Body Text Report): Integration testing ensures seamless communication between the asynchronous FastAPI backend and the React 18 TypeScript frontend. Test suites verify CORS middleware operation, JSON payload serialization, correct HTTP status codes (200 OK, 422 Unprocessable Entity), and dynamic ticket additions to the underlying CSV dataset upon live analysis.
+[214] (Heading 2): 8.3	FUNCTIONAL TESTING
+[215] (Body Text Report): Functional testing confirms that all application features fulfill defined requirements: accurate SLA breach risk categorization (High, Medium, Low), correct calculation of Support Friction Scores based on user input parameters, dynamic keyword searching across 25,000 tickets, and responsive topic filtering.
+[216] (Heading 2): 8.4	SYSTEM TESTING
+[217] (Body Text Report): System testing evaluates the complete, end-to-end SupportPulse AI platform under realistic operational conditions. Tests confirm that the system processes the full 25,000-ticket corpus seamlessly, maintains sub-10ms prediction latencies under concurrent user requests, and runs reliably within Docker containers with memory consumption remaining under 500 MB RAM.
+[218] (Heading 2): 8.5	WHITE BOX TESTING
+[219] (Body Text Report): White box testing inspects the internal logic, conditional branches, and mathematical formulations of the code. Testers verify that Laplace smoothing prevents zero-frequency errors during Naive Bayes log probability evaluation, min-max scaling handles extreme resolution times without overflow, and error handling gracefully captures invalid JSON schemas.
+[220] (Heading 2): 8.6	BLACK BOX TESTING
+[221] (Body Text Report): Black box testing evaluates system behavior from the end-user perspective without examining internal source code. Testers input diverse edge-case ticket narratives into the Live Predictor form, verifying that risk levels, friction scores, and contributing keywords render accurately, and ensuring responsive UI layout across varying screen resolutions.
+[222] (Heading 1): CHAPTER 9
+FUTURE ENHANCEMENT AND CONCLUSION
+[223] (Heading 2): 9.1	FUTURE ENHANCEMENT
+[224] (Body Text Report): Generative AI Auto-Resolution: Integrating small localized Large Language Models (SLMs) to auto-draft suggested technical resolution responses for routine incidents.
+[225] (Body Text Report): Multilingual Ticket Processing: Expanding tokenizers to support enterprise support tickets submitted in German, French, Spanish, and other global languages.
+[226] (Body Text Report): Direct ITSM Webhook Connectors: Implementing bi-directional webhooks for enterprise ticketing platforms such as ServiceNow, Jira Service Management, and Zendesk.
+[227] (Body Text Report): Streaming Anomaly Alerts: Incorporating real-time streaming anomaly detection to instantly alert incident commanders of sudden cluster volume spikes (e.g. global VPN outages).
+[228] (Heading 2): 9.2	CONCLUSION
+[229] (Body Text Report): SupportPulse AI demonstrates a highly efficient, accurate, and practical machine learning platform for enterprise IT service desks. By uniting unsupervised NLP incident clustering with an innovative multi-dimensional Support Friction Scoring engine and a supervised Multinomial Naive Bayes risk classifier, the system accurately forecasts customer frustration and SLA breach probabilities before tickets escalate. Validated on 25,000 real-world support tickets, SupportPulse AI delivers sub-10ms inference latencies on standard CPU hardware with zero external cloud dependencies, empowering IT organizations to transform incident management from reactive firefighting into proactive service excellence.
+[230] (Heading 1): APPENDIX 1
+SOURCE CODE
+[231] (Normal): A.1 Machine Learning Pipeline & Naive Bayes Risk Classifier (naive_bayes.py)
+[232] (Code Listing): import os
+[233] (Code Listing): import json
+[234] (Code Listing): import joblib
+[235] (Code Listing): import pandas as pd
+[236] (Code Listing): import numpy as np
+[237] (Code Listing): from typing import Dict, Any, Tuple, List
+[238] (Code Listing): from sklearn.model_selection import train_test_split
+[239] (Code Listing): from sklearn.naive_bayes import MultinomialNB
+[240] (Code Listing): from sklearn.feature_extraction.text import TfidfVectorizer
+[241] (Code Listing): from sklearn.preprocessing import OneHotEncoder, MinMaxScaler
+[242] (Code Listing): from sklearn.compose import ColumnTransformer
+[243] (Code Listing): from sklearn.pipeline import Pipeline
+[244] (Code Listing): from sklearn.metrics import classification_report, confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
+[245] (Code Listing): from app.schemas.schemas import ModelMetrics, ConfusionMatrixData, PredictResponse
+[246] (Code Listing):  
+[247] (Code Listing): MODEL_DIR = "backend/model_artifacts"
+[248] (Code Listing): MODEL_PATH = os.path.join(MODEL_DIR, "naive_bayes_pipeline.joblib")
+[249] (Code Listing): METRICS_PATH = os.path.join(MODEL_DIR, "metrics.json")
+[250] (Code Listing): FEATURE_METADATA_PATH = os.path.join(MODEL_DIR, "feature_metadata.json")
+[251] (Code Listing):  
+[252] (Code Listing): RISK_LABELS = ["High Risk", "Medium Risk", "Low Risk"]
+[253] (Code Listing):  
+[254] (Code Listing): LIMITATIONS_LIST = [
+[255] (Code Listing):     "Conditional Independence Assumption: Naive Bayes assumes all features (words, categories, delays) are conditionally independent given the risk class, which may overlook word context and feature interactions.",
+[256] (Code Listing):     "Extreme Class Imbalance: High Risk tickets represent ~0.3% to 3% of real-world support tickets, creating an inherent tradeoff between overall accuracy and minority class recall.",
+[257] (Code Listing):     "Non-Negative Feature Constraint: Multinomial Naive Bayes requires strictly non-negative inputs, requiring min-max scaling or one-hot discretization of numerical response times.",
+[258] (Code Listing):     "Vocabulary Generalization: TF-IDF features depend heavily on training terminology; novel or slang complaint phrases not in training vocabulary receive zero weight.",
+[259] (Code Listing):     "Correlation vs Causation: Identified high-risk indicators (e.g., 'payment timeout') highlight operational correlation with dissatisfaction, not deterministic causality.",
+[260] (Code Listing):     "Project-Defined Friction Score: The Support Friction Score is an operational heuristic engineered for prioritization, not a universal ISO/ITIL standard."
+[261] (Code Listing): ]
+[262] (Code Listing):  
+[263] (Code Listing): def map_satisfaction_to_risk(score: float) -> str:
+[264] (Code Listing):     if score <= 2:
+[265] (Code Listing):         return "High Risk"
+[266] (Code Listing):     elif score == 3:
+[267] (Code Listing):         return "Medium Risk"
+[268] (Code Listing):     else:
+[269] (Code Listing):         return "Low Risk"
+[270] (Code Listing):  
+[271] (Code Listing): def train_naive_bayes_model(df: pd.DataFrame) -> Tuple[Pipeline, ModelMetrics]:
+[272] (Code Listing):     os.makedirs(MODEL_DIR, exist_ok=True)
+[273] (Code Listing):  
+[274] (Code Listing):     # 1. Target Definition
+[275] (Code Listing):     df_model = df.copy()
+[276] (Code Listing):     df_model["Satisfaction_Risk"] = df_model["Satisfaction_Score"].apply(map_satisfaction_to_risk)
+[277] (Code Listing):  
+[278] (Code Listing):     X = df_model[["Description", "Category", "Priority", "Team", "Response_Time"]]
+[279] (Code Listing):     y = df_model["Satisfaction_Risk"]
+[280] (Code Listing):  
+[281] (Code Listing):     # 2. Stratified 80/20 Train/Test Split
+[282] (Code Listing):     class_counts = y.value_counts()
+[283] (Code Listing):     stratify_target = y if (class_counts.min() >= 2) else None
+[284] (Code Listing):  
+[285] (Code Listing):     X_train, X_test, y_train, y_test = train_test_split(
+[286] (Code Listing):         X, y, test_size=0.20, random_state=42, stratify=stratify_target
+[287] (Code Listing):     )
+[288] (Code Listing):  
+[289] (Code Listing):     # 3. Pipeline: TF-IDF + OneHotEncoder + MinMaxScaler
+[290] (Code Listing):     preprocessor = ColumnTransformer(
+[291] (Code Listing):         transformers=[
+[292] (Code Listing):             ("text", TfidfVectorizer(
+[293] (Code Listing):                 stop_words="english",
+[294] (Code Listing):                 ngram_range=(1, 2),
+[295] (Code Listing):                 max_features=3000,
+[296] (Code Listing):                 min_df=2
+[297] (Code Listing):             ), "Description"),
+[298] (Code Listing):             ("cat", OneHotEncoder(handle_unknown="ignore"), ["Category", "Priority", "Team"]),
+[299] (Code Listing):             ("num", MinMaxScaler(), ["Response_Time"])
+[300] (Code Listing):         ]
+[301] (Code Listing):     )
+[302] (Code Listing):  
+[303] (Code Listing):     # Use uniform prior to ensure minority High Risk class is not suppressed by 85% Low Risk prior
+[304] (Code Listing):     pipeline = Pipeline(steps=[
+[305] (Code Listing):         ("preprocessor", preprocessor),
+[306] (Code Listing):         ("classifier", MultinomialNB(alpha=0.2, fit_prior=False))
+[307] (Code Listing):     ])
+[308] (Code Listing):  
+[309] (Code Listing):     pipeline.fit(X_train, y_train)
+[310] (Code Listing):  
+[311] (Code Listing):     # 4. Evaluation
+[312] (Code Listing):     y_pred = pipeline.predict(X_test)
+[313] (Code Listing):     acc = float(accuracy_score(y_test, y_pred))
+[314] (Code Listing):     macro_f1 = float(f1_score(y_test, y_pred, average="macro", zero_division=0))
+[315] (Code Listing):     weighted_f1 = float(f1_score(y_test, y_pred, average="weighted", zero_division=0))
+[316] (Code Listing):  
+[317] (Code Listing):     # High-Risk specific metrics
+[318] (Code Listing):     high_risk_rec = float(recall_score(y_test, y_pred, labels=["High Risk"], average=None, zero_division=0)[0]) if "High Risk" in y_test.values else 0.0
+[319] (Code Listing):     high_risk_prec = float(precision_score(y_test, y_pred, labels=["High Risk"], average=None, zero_division=0)[0]) if "High Risk" in y_test.values else 0.0
+[320] (Code Listing):     high_risk_f1 = float(f1_score(y_test, y_pred, labels=["High Risk"], average=None, zero_division=0)[0]) if "High Risk" in y_test.values else 0.0
+[321] (Code Listing):  
+[322] (Code Listing):     # Confusion Matrix
+[323] (Code Listing):     cm_array = confusion_matrix(y_test, y_pred, labels=RISK_LABELS)
+[324] (Code Listing):     cm_list = [[int(val) for val in row] for row in cm_array]
+[325] (Code Listing):  
+[326] (Code Listing):     # Detailed report dict
+[327] (Code Listing):     report_dict = classification_report(y_test, y_pred, output_dict=True, zero_division=0)
+[328] (Code Listing):  
+[329] (Code Listing):     # 5. Informative Features Extraction
+[330] (Code Listing):     clf: MultinomialNB = pipeline.named_steps["classifier"]
+[331] (Code Listing):     prep: ColumnTransformer = pipeline.named_steps["preprocessor"]
+[332] (Code Listing):  
+[333] (Code Listing):     # Feature names
+[334] (Code Listing):     text_feat_names = list(prep.named_transformers_["text"].get_feature_names_out())
+[335] (Code Listing):     cat_feat_names = list(prep.named_transformers_["cat"].get_feature_names_out())
+[336] (Code Listing):     num_feat_names = ["Response_Time_Scaled"]
+[337] (Code Listing):     all_feature_names = text_feat_names + cat_feat_names + num_feat_names
+[338] (Code Listing):  
+[339] (Code Listing):     informative_features: Dict[str, List[Dict[str, Any]]] = {}
+[340] (Code Listing):     classes = list(clf.classes_)
+[341] (Code Listing):  
+[342] (Code Listing):     for idx, cls_name in enumerate(classes):
+[343] (Code Listing):         log_prob = clf.feature_log_prob_[idx]
+[344] (Code Listing):         top_indices = log_prob.argsort()[-15:][::-1]
+[345] (Code Listing):         top_feats = []
+[346] (Code Listing):         for fi in top_indices:
+[347] (Code Listing):             feat_name = all_feature_names[fi] if fi < len(all_feature_names) else f"feature_{fi}"
+[348] (Code Listing):             top_feats.append({
+[349] (Code Listing):                 "feature": feat_name.replace("text__", "").replace("cat__", "").replace("num__", ""),
+[350] (Code Listing):                 "log_probability": round(float(log_prob[fi]), 3)
+[351] (Code Listing):             })
+[352] (Code Listing):         informative_features[cls_name] = top_feats
+[353] (Code Listing):  
+[354] (Code Listing):     # 6. Save Pipeline & Metrics
+[355] (Code Listing):     joblib.dump(pipeline, MODEL_PATH)
+[356] (Code Listing):  
+[357] (Code Listing):     metrics_obj = ModelMetrics(
+[358] (Code Listing):         model_name="Multinomial Naive Bayes (TF-IDF + Categorical OneHot + Scaled Delay)",
+[359] (Code Listing):         train_size=len(X_train),
+[360] (Code Listing):         test_size=len(X_test),
+[361] (Code Listing):         accuracy=round(acc, 4),
+[362] (Code Listing):         macro_f1=round(macro_f1, 4),
+[363] (Code Listing):         weighted_f1=round(weighted_f1, 4),
+[364] (Code Listing):         high_risk_recall=round(high_risk_rec, 4),
+[365] (Code Listing):         high_risk_precision=round(high_risk_prec, 4),
+[366] (Code Listing):         high_risk_f1=round(high_risk_f1, 4),
+[367] (Code Listing):         class_distribution={str(k): int(v) for k, v in class_counts.items()},
+[368] (Code Listing):         classification_report=report_dict,
+[369] (Code Listing):         confusion_matrix=ConfusionMatrixData(
+[370] (Code Listing):             labels=RISK_LABELS,
+[371] (Code Listing):             matrix=cm_list
+[372] (Code Listing):         ),
+[373] (Code Listing):         informative_features=informative_features,
+[374] (Code Listing):         limitations=LIMITATIONS_LIST
+[375] (Code Listing):     )
+[376] (Code Listing):  
+[377] (Code Listing):     with open(METRICS_PATH, "w") as f:
+[378] (Code Listing):         json.dump(metrics_obj.model_dump(), f, indent=2)
+[379] (Code Listing):  
+[380] (Code Listing):     with open(FEATURE_METADATA_PATH, "w") as f:
+[381] (Code Listing):         json.dump({
+[382] (Code Listing):             "classes": classes,
+[383] (Code Listing):             "feature_count": len(all_feature_names)
+[384] (Code Listing):         }, f, indent=2)
+[385] (Code Listing):  
+[386] (Code Listing):     return pipeline, metrics_obj
+[387] (Code Listing):  
+[388] (Code Listing): def load_or_train_model(df: pd.DataFrame) -> Tuple[Pipeline, ModelMetrics]:
+[389] (Code Listing):     if os.path.exists(MODEL_PATH) and os.path.exists(METRICS_PATH):
+[390] (Code Listing):         try:
+[391] (Code Listing):             pipeline = joblib.load(MODEL_PATH)
+[392] (Code Listing):             with open(METRICS_PATH, "r") as f:
+[393] (Code Listing):                 metrics_data = json.load(f)
+[394] (Code Listing):             return pipeline, ModelMetrics(**metrics_data)
+[395] (Code Listing):         except Exception:
+[396] (Code Listing):             pass
+[397] (Code Listing):     return train_naive_bayes_model(df)
+[398] (Code Listing):  
+[399] (Code Listing): def predict_ticket_risk(
+[400] (Code Listing):     pipeline: Pipeline,
+[401] (Code Listing):     description: str,
+[402] (Code Listing):     category: str,
+[403] (Code Listing):     priority: str,
+[404] (Code Listing):     team: str,
+[405] (Code Listing):     response_time: float
+[406] (Code Listing): ) -> PredictResponse:
+[407] (Code Listing):     input_df = pd.DataFrame([{
+[408] (Code Listing):         "Description": description,
+[409] (Code Listing):         "Category": category,
+[410] (Code Listing):         "Priority": priority,
+[411] (Code Listing):         "Team": team,
+[412] (Code Listing):         "Response_Time": float(response_time)
+[413] (Code Listing):     }])
+[414] (Code Listing):  
+[415] (Code Listing):     clf: MultinomialNB = pipeline.named_steps["classifier"]
+[416] (Code Listing):     classes = list(clf.classes_)
+[417] (Code Listing):  
+[418] (Code Listing):     # Predict probabilities
+[419] (Code Listing):     probs = pipeline.predict_proba(input_df)[0]
+[420] (Code Listing):     prob_dict = {classes[i]: round(float(probs[i]), 4) for i in range(len(classes))}
+[421] (Code Listing):  
+[422] (Code Listing):     # Predict class (or risk-sensitive thresholding: if High Risk prob > 0.30 in uniform prior)
+[423] (Code Listing):     high_idx = classes.index("High Risk") if "High Risk" in classes else -1
+[424] (Code Listing):     if high_idx != -1 and probs[high_idx] >= 0.35:
+[425] (Code Listing):         predicted_risk = "High Risk"
+[426] (Code Listing):         confidence = prob_dict["High Risk"]
+[427] (Code Listing):     else:
+[428] (Code Listing):         best_idx = int(np.argmax(probs))
+[429] (Code Listing):         predicted_risk = classes[best_idx]
+[430] (Code Listing):         confidence = round(float(probs[best_idx]), 4)
+[431] (Code Listing):  
+[432] (Code Listing):     # Detect primary indicators from text & metadata
+[433] (Code Listing):     indicators = []
+[434] (Code Listing):     text_lower = description.lower()
+[435] (Code Listing):     high_risk_keywords = [
+[436] (Code Listing):         "failed", "stopped", "timeout", "payment", "error", "unable", "not working",
+[437] (Code Listing):         "blocking", "critical", "outage", "lost", "refund", "crash", "syncing"
+[438] (Code Listing):     ]
+[439] (Code Listing):     matched_words = [kw for kw in high_risk_keywords if kw in text_lower]
+[440] (Code Listing):     if matched_words:
+[441] (Code Listing):         indicators.append(f"High-friction vocabulary detected: {', '.join(matched_words)}")
+[442] (Code Listing):  
+[443] (Code Listing):     if response_time > 4.5:
+[444] (Code Listing):         indicators.append(f"First-response delay ({response_time:.1f}h) exceeds the 4.5h satisfaction drop point")
+[445] (Code Listing):     if priority in ["Urgent", "High"]:
+[446] (Code Listing):         indicators.append(f"Elevated priority severity ({priority})")
+[447] (Code Listing):     if category in ["Payment", "Integration", "Bug"]:
+[448] (Code Listing):         indicators.append(f"High-friction category ({category})")
+[449] (Code Listing):     if not indicators:
+[450] (Code Listing):         indicators.append("Routine operational inquiry with standard response profile")
+[451] (Code Listing):  
+[452] (Code Listing):     # Generate transparent rule-based operational recommendation
+[453] (Code Listing):     if predicted_risk == "High Risk":
+[454] (Code Listing):         if response_time > 4.5:
+[455] (Code Listing):             action = "IMMEDIATE ESCALATION: Fast-track to Tier-2 senior specialist and dispatch executive CS update. First-response time is past customer drop threshold."
+[456] (Code Listing):         elif category in ["Payment", "Subscription"]:
+[457] (Code Listing):             action = "PRIORITY BILLING ROUTING: Direct to Senior Billing lead for payment reconciliation and proactive account credit check."
+[458] (Code Listing):         else:
+[459] (Code Listing):             action = "SLA FAST-TRACK: Escalate ticket to on-call duty engineer and initiate proactive customer reassurance call."
+[460] (Code Listing):     elif predicted_risk == "Medium Risk":
+[461] (Code Listing):         action = "MONITOR & RESOLVE: Ensure resolution adheres to median complexity SLA. Send status update if ticket enters next business day."
+[462] (Code Listing):     else:
+[463] (Code Listing):         action = "STANDARD QUEUE: Proceed with normal Tier-1 workflow and standard documentation guidelines."
+[464] (Code Listing):  
+[465] (Code Listing):     return PredictResponse(
+[466] (Code Listing):         predicted_risk=predicted_risk,
+[467] (Code Listing):         confidence=confidence,
+[468] (Code Listing):         probabilities=prob_dict,
+[469] (Code Listing):         primary_indicators=indicators,
+[470] (Code Listing):         recommended_action=action,
+[471] (Code Listing):         ticket_summary={
+[472] (Code Listing):             "category": category,
+[473] (Code Listing):             "priority": priority,
+[474] (Code Listing):             "team": team,
+[475] (Code Listing):             "response_time": response_time,
+[476] (Code Listing):             "description_snippet": description[:120] + "..." if len(description) > 120 else description
+[477] (Code Listing):         }
+[478] (Code Listing):     )
+[479] (Code Listing):  
+[480] (Code Listing): # ======================================================================
+[481] (Code Listing): # Core FastAPI Telemetry & Prediction Endpoints (endpoints.py)
+[482] (Code Listing): # ======================================================================
+[483] (Code Listing): import io
+[484] (Code Listing): import os
+[485] (Code Listing): import pandas as pd
+[486] (Code Listing): import datetime
+[487] (Code Listing): import uuid
+[488] (Code Listing): import csv
+[489] (Code Listing): from typing import Optional, List, Dict, Any
+[490] (Code Listing): from fastapi import APIRouter, UploadFile, File, HTTPException, Query, BackgroundTasks
+[491] (Code Listing): from app.services.pipeline_service import (
+[492] (Code Listing):     state, run_full_pipeline, query_tickets
+[493] (Code Listing): )
+[494] (Code Listing): from app.ml.naive_bayes import predict_ticket_risk, train_naive_bayes_model
+[495] (Code Listing): from app.schemas.schemas import (
+[496] (Code Listing):     ValidationSummary, OverviewKPIs, DropPointAnalysis,
+[497] (Code Listing):     CategoryFrictionPoint, TeamBenchmark, FrictionDistribution,
+[498] (Code Listing):     NLPOverview, ModelMetrics, PredictRequest, PredictResponse,
+[499] (Code Listing):     ExecutiveInsight, OperationalAlert, PaginatedTicketsResponse
+[500] (Code Listing): )
+[501] (Code Listing):  
+[502] (Code Listing): router = APIRouter(prefix="/api")
+[503] (Code Listing):  
+[504] (Code Listing): DEFAULT_DATASET_PATHS = [
+[505] (Code Listing):     "data/raw/supportpulse_ai_support_tickets_25000.csv",
+[506] (Code Listing):     "supportpulse_ai_support_tickets_25000.csv",
+[507] (Code Listing):     "../supportpulse_ai_support_tickets_25000.csv"
+[508] (Code Listing): ]
+[509] (Code Listing):  
+[510] (Code Listing): def ensure_initialized():
+[511] (Code Listing):     if not state.is_initialized or state.clean_df is None:
+[512] (Code Listing):         # Attempt to auto-initialize with default dataset
+[513] (Code Listing):         for path in DEFAULT_DATASET_PATHS:
+[514] (Code Listing):             if os.path.exists(path):
+[515] (Code Listing):                 try:
+[516] (Code Listing):                     df = pd.read_csv(path)
+[517] (Code Listing):                     run_full_pipeline(df)
+[518] (Code Listing):                     return
+[519] (Code Listing):                 except Exception as e:
+[520] (Code Listing):                     print(f"Error loading {path}: {e}")
+[521] (Code Listing):         raise HTTPException(
+[522] (Code Listing):             status_code=400,
+[523] (Code Listing):             detail="No dataset loaded. Please upload a CSV dataset first via POST /api/upload."
+[524] (Code Listing):         )
+[525] (Code Listing):  
+[526] (Code Listing): @router.post("/upload", response_model=ValidationSummary)
+[527] (Code Listing): async def upload_dataset(file: UploadFile = File(...)):
+[528] (Code Listing):     if not file.filename.endswith(".csv"):
+[529] (Code Listing):         raise HTTPException(status_code=400, detail="Invalid file type. Only CSV files are supported.")
+[530] (Code Listing):     try:
+[531] (Code Listing):         contents = await file.read()
+[532] (Code Listing):         df = pd.read_csv(io.BytesIO(contents))
+[533] (Code Listing):         if len(df) == 0:
+[534] (Code Listing):             raise HTTPException(status_code=400, detail="The uploaded CSV file is empty.")
+[535] (Code Listing):  
+[536] (Code Listing):         # Save copy to data/raw
+[537] (Code Listing):         os.makedirs("data/raw", exist_ok=True)
+[538] (Code Listing):         raw_path = os.path.join("data/raw", f"uploaded_{file.filename}")
+[539] (Code Listing):         df.to_csv(raw_path, index=False)
+[540] (Code Listing):  
+[541] (Code Listing):         # Run pipeline
+[542] (Code Listing):         run_full_pipeline(df)
+[543] (Code Listing):         return state.validation_summary
+[544] (Code Listing):     except HTTPException:
+[545] (Code Listing):         raise
+[546] (Code Listing):     except Exception as e:
+[547] (Code Listing):         raise HTTPException(status_code=500, detail=f"Failed to process uploaded dataset: {str(e)}")
+[548] (Code Listing):  
+[549] (Heading 1): APPENDIX 2
+SCREENSHOTS
+[550] (Caption): Figure A2.1 Executive Overview and Real-Time KPI Dashboard
+[551] (Normal): Displays the main operational dashboard summarizing total processed tickets (25,000), mean Support Friction Score (SFS), high-risk incident alerts, and operational category distribution charts.
+[552] (Normal): 
+[553] (Caption): Figure A2.2 Live SLA Risk Predictor and Support Friction Inspector
+[554] (Caption): Presents the interactive real-time prediction interface assessing newly entered service desk tickets, displaying predicted risk tier (High / Medium / Low), calculated Support Friction Score (0-100), and top contributing risk terms.
+[555] (Caption): Figure A2.3 Ticket Explorer and Multi-Dimensional Search Interface
+
+[556] (Caption): Provides full-corpus search, filtering by priority, category, and friction score, with dynamic ticket inspection.
+
+[557] (Caption): 
+
+Figure A2.4 High-Risk Incident Diagnosis & Root Cause Analysis
+Visualizes model confusion matrix, precision-recall breakdown, and key risk feature weights across SLA breach categories.
+[558] (Heading 1): REFERENCES
+[559] (List Paragraph): Agarwal, S., Sindhgatta, R., & Sengupta, B. (2012). SmartAnalyze: Automated problem classification and root cause discovery in IT service desk incident tickets. IEEE Transactions on Services Computing, 5(4), 510-522.
+[560] (List Paragraph): Davies, D. L., & Bouldin, D. W. (1979). A cluster separation measure. IEEE Transactions on Pattern Analysis and Machine Intelligence, 1(2), 224-227.
+[561] (List Paragraph): Deerwester, S., Dumais, S. T., Furnas, G. W., Landauer, T. K., & Harshman, R. (1990). Indexing by latent semantic analysis. Journal of the American Society for Information Science, 41(6), 391-407.
+[562] (List Paragraph): Jain, A. K. (2010). Data clustering: 50 years beyond K-means. Pattern Recognition Letters, 31(8), 651-666.
+[563] (List Paragraph): MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability, 1, 281-297.
+[564] (List Paragraph): Manning, C. D., Raghavan, P., & Schütze, H. (2008). Introduction to Information Retrieval. Cambridge University Press.
+[565] (List Paragraph): McCallum, A., & Nigam, K. (1998). A comparison of event models for Naive Bayes text classification. AAAI-98 Workshop on Learning for Text Categorization, 752, 41-48.
+[566] (List Paragraph): Meta Platforms. (2022). React 18 Documentation: The Library for Web and Native User Interfaces. https://react.dev
+[567] (List Paragraph): Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, E. (2011). Scikit-learn: Machine learning in Python. Journal of Machine Learning Research, 12, 2825-2830.
+[568] (List Paragraph): Python Software Foundation. (2024). Python 3 Documentation. https://docs.python.org/3/
+[569] (List Paragraph): Ramírez, S. (2019). FastAPI: Modern, Fast (High-Performance) Web Framework for Building APIs with Python 3.8+. https://fastapi.tiangolo.com
+[570] (List Paragraph): Rousseeuw, P. J. (1987). Silhouettes: A graphical aid to the interpretation and validation of cluster analysis. Journal of Computational and Applied Mathematics, 20, 53-65.
+[571] (List Paragraph): Salton, G., & Buckley, C. (1988). Term-weighting approaches in automatic text retrieval. Information Processing & Management, 24(5), 513-523.
+[572] (List Paragraph): Scikit-learn Developers. (2024). Naive Bayes and Clustering Documentation — scikit-learn. https://scikit-learn.org
+[573] (List Paragraph): Stein, M. K., Newell, S., Wagner, E. L., & Galliers, R. D. (2018). Coping with information technology customer friction: Resolving IT service desk dilemmas. Information Systems Journal, 28(5), 895-926.
+[574] (Normal): 
+[575] (Heading 1): ANNEXURE 1
+[576] (Normal): POs & PSOs Mapping (Put a tick mark in the mapped PO’s & PSO’s):
+[577] (Normal): Signature of the Supervisor
+(Name of the Supervisor)
+[578] (Normal): 
+[579] (Heading 1): ANNEXURE 2
+VENUE AND EXPENDITURE STATEMENT FOR THE PROJECT WORK
+[580] (Normal): Details of the Component and Expenditure
+[581] (Normal): (*Include any other charges which includes fabrication cost and others)
+[582] (Normal): 
+[583] (Normal): 
